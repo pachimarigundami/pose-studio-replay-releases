@@ -1,0 +1,17 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.psr.backdrop.size": {
+      "loop": true,
+      "bones": {
+        "walls": {
+          "scale": [
+            "q.property('psr:hx') / 100",
+            "q.property('psr:hy') / 100",
+            "q.property('psr:hz') / 100"
+          ]
+        }
+      }
+    }
+  }
+}

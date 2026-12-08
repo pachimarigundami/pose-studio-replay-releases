@@ -1,0 +1,29 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.psr.still.face": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      "-q.body_y_rotation",
+      0
+     ]
+    },
+    "plane": {
+     "rotation": [
+      "v.fp",
+      "v.fy",
+      0
+     ],
+     "scale": [
+      "q.property('psr:w')",
+      "q.property('psr:h')",
+      1
+     ]
+    }
+   }
+  }
+ }
+}

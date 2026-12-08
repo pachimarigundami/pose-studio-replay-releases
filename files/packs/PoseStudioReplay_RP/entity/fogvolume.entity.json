@@ -1,0 +1,42 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "psr:fogvolume",
+   "materials": {
+    "default": "entity_alphablend"
+   },
+   "textures": {
+    "t0": "textures/entity/psr_fog/fog_0",
+    "t1": "textures/entity/psr_fog/fog_1",
+    "t2": "textures/entity/psr_fog/fog_2",
+    "t3": "textures/entity/psr_fog/fog_3",
+    "t4": "textures/entity/psr_fog/fog_4"
+   },
+   "geometry": {
+    "default": "geometry.psr.fogvolume"
+   },
+   "animations": {
+    "shape": "animation.psr.fogvolume.shape"
+   },
+   "scripts": {
+    "pre_animation": [
+     "v.p = q.property('psr:cv') ? q.property('psr:cpitch') / 10 : q.camera_rotation(0);",
+     "v.y = q.property('psr:cv') ? q.property('psr:cyaw') / 10 : q.camera_rotation(1);",
+     "v.cp = math.cos(v.p);",
+     "v.vx = -math.sin(v.y) * v.cp * q.property('psr:hx');",
+     "v.vy = -math.sin(v.p) * q.property('psr:hy');",
+     "v.vz = math.cos(v.y) * v.cp * q.property('psr:hz');",
+     "v.fy = math.atan2(-v.vx, v.vz);",
+     "v.fp = math.atan2(-v.vy, math.sqrt(v.vx * v.vx + v.vz * v.vz));"
+    ],
+    "animate": [
+     "shape"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.psr.fogvolume"
+   ]
+  }
+ }
+}

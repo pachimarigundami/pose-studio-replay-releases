@@ -1,0 +1,117 @@
+{
+ "format_version": "1.20.80",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "psr:fogvolume",
+   "is_spawnable": false,
+   "is_summonable": true,
+   "properties": {
+    "psr:hx": {
+     "type": "int",
+     "range": [
+      1,
+      100000
+     ],
+     "default": 600,
+     "client_sync": true
+    },
+    "psr:hy": {
+     "type": "int",
+     "range": [
+      1,
+      100000
+     ],
+     "default": 200,
+     "client_sync": true
+    },
+    "psr:hz": {
+     "type": "int",
+     "range": [
+      1,
+      100000
+     ],
+     "default": 600,
+     "client_sync": true
+    },
+    "psr:col": {
+     "type": "int",
+     "range": [
+      0,
+      16777215
+     ],
+     "default": 13684944,
+     "client_sync": true
+    },
+    "psr:den": {
+     "type": "int",
+     "range": [
+      0,
+      4
+     ],
+     "default": 2,
+     "client_sync": true
+    },
+    "psr:cv": {
+     "type": "bool",
+     "default": false,
+     "client_sync": true
+    },
+    "psr:cyaw": {
+     "type": "int",
+     "range": [
+      -1800,
+      1800
+     ],
+     "default": 0,
+     "client_sync": true
+    },
+    "psr:cpitch": {
+     "type": "int",
+     "range": [
+      -900,
+      900
+     ],
+     "default": 0,
+     "client_sync": true
+    }
+   }
+  },
+  "components": {
+   "minecraft:type_family": {
+    "family": [
+     "psr",
+     "inanimate"
+    ]
+   },
+   "minecraft:collision_box": {
+    "width": 0.1,
+    "height": 0.1
+   },
+   "minecraft:health": {
+    "value": 20,
+    "max": 20
+   },
+   "minecraft:physics": {
+    "has_gravity": false,
+    "has_collision": false
+   },
+   "minecraft:pushable": {
+    "is_pushable": false,
+    "is_pushable_by_piston": false
+   },
+   "minecraft:knockback_resistance": {
+    "value": 1
+   },
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "cause": "all",
+      "deals_damage": false
+     }
+    ]
+   },
+   "minecraft:fire_immune": {},
+   "minecraft:persistent": {}
+  }
+ }
+}

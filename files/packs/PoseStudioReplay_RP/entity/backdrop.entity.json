@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "psr:backdrop",
+      "materials": {
+        "default": "entity_emissive"
+      },
+      "textures": {
+        "magenta": "textures/entity/psr_backdrop/backdrop_magenta",
+        "green": "textures/entity/psr_backdrop/backdrop_green"
+      },
+      "geometry": {
+        "default": "geometry.psr.backdrop"
+      },
+      "animations": {
+        "size": "animation.psr.backdrop.size"
+      },
+      "scripts": {
+        "animate": [
+          "size"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.psr.backdrop"
+      ]
+    }
+  }
+}

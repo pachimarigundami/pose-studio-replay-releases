@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Pose Studio Replay",
+    "description": "The in-world half of Pose Studio Replay.",
+    "uuid": "ded01f8c-5846-4e25-801d-506b0970c687",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "5a7ec932-65c6-49af-937b-0f260d72471d",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "4d2cd507-268d-4fd2-b410-586b75401b31",
+      "version": [
+        0,
+        1,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.5.0"
+    },
+    {
+      "uuid": "71e9e20e-e6b8-4272-a5b7-7b51ca1f398d",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

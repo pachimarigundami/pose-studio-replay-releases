@@ -1,0 +1,338 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "psr:mannequin",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "properties": {
+        "psr:a0": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a1": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a2": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a3": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a4": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a5": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a6": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a7": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a8": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a9": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a10": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a11": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a12": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a13": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:a14": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o0": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o1": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o2": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o3": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o4": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o5": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o6": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o7": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o8": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o9": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o10": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o11": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o12": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:o13": {
+          "type": "int",
+          "range": [
+            0,
+            16777215
+          ],
+          "default": 8390656,
+          "client_sync": true
+        },
+        "psr:skin": {
+          "type": "int",
+          "range": [
+            0,
+            524287
+          ],
+          "default": 0,
+          "client_sync": true
+        },
+        "psr:slim": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        },
+        "psr:far": {
+          "type": "int",
+          "range": [
+            0,
+            2097151
+          ],
+          "default": 0,
+          "client_sync": true
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "psr_mannequin",
+          "psr",
+          "inanimate"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.6,
+        "height": 1.8
+      },
+      "minecraft:health": {
+        "value": 1000000,
+        "max": 1000000
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": false
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "override",
+            "deals_damage": true
+          },
+          {
+            "cause": "all",
+            "deals_damage": false
+          }
+        ]
+      },
+      "minecraft:persistent": {},
+      "minecraft:body_rotation_blocked": {}
+    }
+  }
+}

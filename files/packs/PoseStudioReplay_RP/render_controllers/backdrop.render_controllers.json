@@ -1,0 +1,24 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.psr.backdrop": {
+      "arrays": {
+        "textures": {
+          "Array.colours": [
+            "Texture.magenta",
+            "Texture.green"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Array.colours[q.property('psr:c')]"
+      ]
+    }
+  }
+}

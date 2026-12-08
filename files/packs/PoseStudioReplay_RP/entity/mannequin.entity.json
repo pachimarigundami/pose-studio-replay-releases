@@ -1,0 +1,109 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "psr:mannequin",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/steve",
+        "skin1": "textures/entity/psr/skin_1",
+        "skin2": "textures/entity/psr/skin_2",
+        "skin3": "textures/entity/psr/skin_3",
+        "skin4": "textures/entity/psr/skin_4",
+        "skin5": "textures/entity/psr/skin_5",
+        "skin6": "textures/entity/psr/skin_6",
+        "skin7": "textures/entity/psr/skin_7",
+        "skin8": "textures/entity/psr/skin_8",
+        "skin9": "textures/entity/psr/skin_9",
+        "skin10": "textures/entity/psr/skin_10",
+        "skin11": "textures/entity/psr/skin_11",
+        "skin12": "textures/entity/psr/skin_12",
+        "skin13": "textures/entity/psr/skin_13",
+        "skin14": "textures/entity/psr/skin_14",
+        "skin15": "textures/entity/psr/skin_15",
+        "skin16": "textures/entity/psr/skin_16",
+        "skin17": "textures/entity/psr/skin_17",
+        "skin18": "textures/entity/psr/skin_18",
+        "skin19": "textures/entity/psr/skin_19",
+        "skin20": "textures/entity/psr/skin_20",
+        "skin21": "textures/entity/psr/skin_21",
+        "skin22": "textures/entity/psr/skin_22",
+        "skin23": "textures/entity/psr/skin_23",
+        "skin24": "textures/entity/psr/skin_24",
+        "skin25": "textures/entity/psr/skin_25",
+        "skin26": "textures/entity/psr/skin_26",
+        "skin27": "textures/entity/psr/skin_27",
+        "skin28": "textures/entity/psr/skin_28",
+        "skin29": "textures/entity/psr/skin_29",
+        "skin30": "textures/entity/psr/skin_30",
+        "skin31": "textures/entity/psr/skin_31",
+        "skin32": "textures/entity/psr/skin_32",
+        "clear": "textures/entity/psr/clear"
+      },
+      "geometry": {
+        "default": "geometry.psr.mannequin"
+      },
+      "animations": {
+        "pose": "animation.psr.mannequin.pose"
+      },
+      "scripts": {
+        "variables": {
+          "variable.cloak_angle": "public"
+        },
+        "pre_animation": [
+          "v.cloak_angle = (q.property('psr:o13') - math.floor(q.property('psr:o13') / 4096) * 4096) * 0.087890625 - 180;",
+          "v.ta0 = math.floor(q.property('psr:a0') / 4096) * 0.087890625 - 180; v.ta1 = (q.property('psr:a0') - math.floor(q.property('psr:a0') / 4096) * 4096) * 0.087890625 - 180; v.ta2 = math.floor(q.property('psr:a1') / 4096) * 0.087890625 - 180; v.ta3 = (q.property('psr:a1') - math.floor(q.property('psr:a1') / 4096) * 4096) * 0.087890625 - 180; v.ta4 = math.floor(q.property('psr:a2') / 4096) * 0.087890625 - 180; v.ta5 = (q.property('psr:a2') - math.floor(q.property('psr:a2') / 4096) * 4096) * 0.087890625 - 180;",
+          "v.ta6 = math.floor(q.property('psr:a3') / 4096) * 0.087890625 - 180; v.ta7 = (q.property('psr:a3') - math.floor(q.property('psr:a3') / 4096) * 4096) * 0.087890625 - 180; v.ta8 = math.floor(q.property('psr:a4') / 4096) * 0.087890625 - 180; v.ta9 = (q.property('psr:a4') - math.floor(q.property('psr:a4') / 4096) * 4096) * 0.087890625 - 180; v.ta10 = math.floor(q.property('psr:a5') / 4096) * 0.087890625 - 180; v.ta11 = (q.property('psr:a5') - math.floor(q.property('psr:a5') / 4096) * 4096) * 0.087890625 - 180;",
+          "v.ta12 = math.floor(q.property('psr:a6') / 4096) * 0.087890625 - 180; v.ta13 = (q.property('psr:a6') - math.floor(q.property('psr:a6') / 4096) * 4096) * 0.087890625 - 180; v.ta14 = math.floor(q.property('psr:a7') / 4096) * 0.087890625 - 180; v.ta15 = (q.property('psr:a7') - math.floor(q.property('psr:a7') / 4096) * 4096) * 0.087890625 - 180; v.ta16 = math.floor(q.property('psr:a8') / 4096) * 0.087890625 - 180; v.ta17 = (q.property('psr:a8') - math.floor(q.property('psr:a8') / 4096) * 4096) * 0.087890625 - 180;",
+          "v.ta18 = math.floor(q.property('psr:a9') / 4096) * 0.087890625 - 180; v.ta19 = (q.property('psr:a9') - math.floor(q.property('psr:a9') / 4096) * 4096) * 0.087890625 - 180; v.ta20 = math.floor(q.property('psr:a10') / 4096) * 0.087890625 - 180; v.ta21 = (q.property('psr:a10') - math.floor(q.property('psr:a10') / 4096) * 4096) * 0.087890625 - 180; v.ta22 = math.floor(q.property('psr:a11') / 4096) * 0.087890625 - 180; v.ta23 = (q.property('psr:a11') - math.floor(q.property('psr:a11') / 4096) * 4096) * 0.087890625 - 180;",
+          "v.ta24 = math.floor(q.property('psr:a12') / 4096) * 0.087890625 - 180; v.ta25 = (q.property('psr:a12') - math.floor(q.property('psr:a12') / 4096) * 4096) * 0.087890625 - 180; v.ta26 = math.floor(q.property('psr:a13') / 4096) * 0.087890625 - 180; v.ta27 = (q.property('psr:a13') - math.floor(q.property('psr:a13') / 4096) * 4096) * 0.087890625 - 180; v.ta28 = math.floor(q.property('psr:a14') / 4096) * 0.087890625 - 180; v.ta29 = (q.property('psr:a14') - math.floor(q.property('psr:a14') / 4096) * 4096) * 0.087890625 - 180;",
+          "v.to0 = (math.floor(q.property('psr:o0') / 4096) - 2048) / 64; v.to1 = ((q.property('psr:o0') - math.floor(q.property('psr:o0') / 4096) * 4096) - 2048) / 64; v.to2 = (math.floor(q.property('psr:o1') / 4096) - 2048) / 64; v.to3 = ((q.property('psr:o1') - math.floor(q.property('psr:o1') / 4096) * 4096) - 2048) / 64; v.to4 = (math.floor(q.property('psr:o2') / 4096) - 2048) / 64; v.to5 = ((q.property('psr:o2') - math.floor(q.property('psr:o2') / 4096) * 4096) - 2048) / 64;",
+          "v.to6 = (math.floor(q.property('psr:o3') / 4096) - 2048) / 64; v.to7 = ((q.property('psr:o3') - math.floor(q.property('psr:o3') / 4096) * 4096) - 2048) / 64; v.to8 = (math.floor(q.property('psr:o4') / 4096) - 2048) / 64; v.to9 = ((q.property('psr:o4') - math.floor(q.property('psr:o4') / 4096) * 4096) - 2048) / 64; v.to10 = (math.floor(q.property('psr:o5') / 4096) - 2048) / 64; v.to11 = ((q.property('psr:o5') - math.floor(q.property('psr:o5') / 4096) * 4096) - 2048) / 64;",
+          "v.to12 = (math.floor(q.property('psr:o6') / 4096) - 2048) / 64; v.to13 = ((q.property('psr:o6') - math.floor(q.property('psr:o6') / 4096) * 4096) - 2048) / 64; v.to14 = (math.floor(q.property('psr:o7') / 4096) - 2048) / 64; v.to15 = ((q.property('psr:o7') - math.floor(q.property('psr:o7') / 4096) * 4096) - 2048) / 64; v.to16 = (math.floor(q.property('psr:o8') / 4096) - 2048) / 64; v.to17 = ((q.property('psr:o8') - math.floor(q.property('psr:o8') / 4096) * 4096) - 2048) / 64;",
+          "v.to18 = (math.floor(q.property('psr:o9') / 4096) - 2048) / 64; v.to19 = ((q.property('psr:o9') - math.floor(q.property('psr:o9') / 4096) * 4096) - 2048) / 64; v.to20 = (math.floor(q.property('psr:o10') / 4096) - 2048) / 64; v.to21 = ((q.property('psr:o10') - math.floor(q.property('psr:o10') / 4096) * 4096) - 2048) / 64; v.to22 = (math.floor(q.property('psr:o11') / 4096) - 2048) / 64; v.to23 = ((q.property('psr:o11') - math.floor(q.property('psr:o11') / 4096) * 4096) - 2048) / 64;",
+          "v.to24 = (math.floor(q.property('psr:o12') / 4096) - 2048) / 64; v.to25 = ((q.property('psr:o12') - math.floor(q.property('psr:o12') / 4096) * 4096) - 2048) / 64; v.to26 = (math.floor(q.property('psr:o13') / 4096) - 2048) / 64;",
+          "v.pose_d = math.abs(v.ta0 - v.la0) + math.abs(v.ta1 - v.la1) + math.abs(v.ta2 - v.la2) + math.abs(v.ta3 - v.la3) + math.abs(v.ta4 - v.la4) + math.abs(v.ta5 - v.la5) + math.abs(v.ta6 - v.la6) + math.abs(v.ta7 - v.la7) + math.abs(v.ta8 - v.la8) + math.abs(v.ta9 - v.la9) + math.abs(v.ta10 - v.la10) + math.abs(v.ta11 - v.la11);",
+          "v.pose_d = v.pose_d + math.abs(v.ta12 - v.la12) + math.abs(v.ta13 - v.la13) + math.abs(v.ta14 - v.la14) + math.abs(v.ta15 - v.la15) + math.abs(v.ta16 - v.la16) + math.abs(v.ta17 - v.la17) + math.abs(v.ta18 - v.la18) + math.abs(v.ta19 - v.la19) + math.abs(v.ta20 - v.la20) + math.abs(v.ta21 - v.la21) + math.abs(v.ta22 - v.la22) + math.abs(v.ta23 - v.la23);",
+          "v.pose_d = v.pose_d + math.abs(v.ta24 - v.la24) + math.abs(v.ta25 - v.la25) + math.abs(v.ta26 - v.la26) + math.abs(v.ta27 - v.la27) + math.abs(v.ta28 - v.la28) + math.abs(v.ta29 - v.la29) + math.abs(v.to0 - v.lo0) + math.abs(v.to1 - v.lo1) + math.abs(v.to2 - v.lo2) + math.abs(v.to3 - v.lo3) + math.abs(v.to4 - v.lo4) + math.abs(v.to5 - v.lo5);",
+          "v.pose_d = v.pose_d + math.abs(v.to6 - v.lo6) + math.abs(v.to7 - v.lo7) + math.abs(v.to8 - v.lo8) + math.abs(v.to9 - v.lo9) + math.abs(v.to10 - v.lo10) + math.abs(v.to11 - v.lo11) + math.abs(v.to12 - v.lo12) + math.abs(v.to13 - v.lo13) + math.abs(v.to14 - v.lo14) + math.abs(v.to15 - v.lo15) + math.abs(v.to16 - v.lo16) + math.abs(v.to17 - v.lo17);",
+          "v.pose_d = v.pose_d + math.abs(v.to18 - v.lo18) + math.abs(v.to19 - v.lo19) + math.abs(v.to20 - v.lo20) + math.abs(v.to21 - v.lo21) + math.abs(v.to22 - v.lo22) + math.abs(v.to23 - v.lo23) + math.abs(v.to24 - v.lo24) + math.abs(v.to25 - v.lo25) + math.abs(v.to26 - v.lo26);",
+          "v.pose_ch = v.pose_d > 0.0001;",
+          "v.pose_t = (v.pose_ch ? 0.0 : v.pose_t) + q.delta_time; v.pose_al = math.clamp(v.pose_t * 20.0, 0.0, 1.0);",
+          "v.fa0 = v.pose_ch ? v.sa0 : v.fa0; v.la0 = v.ta0; v.sa0 = math.lerprotate(v.fa0, v.ta0, v.pose_al); v.fa1 = v.pose_ch ? v.sa1 : v.fa1; v.la1 = v.ta1; v.sa1 = math.lerprotate(v.fa1, v.ta1, v.pose_al); v.fa2 = v.pose_ch ? v.sa2 : v.fa2; v.la2 = v.ta2; v.sa2 = math.lerprotate(v.fa2, v.ta2, v.pose_al); v.fa3 = v.pose_ch ? v.sa3 : v.fa3; v.la3 = v.ta3; v.sa3 = math.lerprotate(v.fa3, v.ta3, v.pose_al); v.fa4 = v.pose_ch ? v.sa4 : v.fa4; v.la4 = v.ta4; v.sa4 = math.lerprotate(v.fa4, v.ta4, v.pose_al); v.fa5 = v.pose_ch ? v.sa5 : v.fa5; v.la5 = v.ta5; v.sa5 = math.lerprotate(v.fa5, v.ta5, v.pose_al);",
+          "v.fa6 = v.pose_ch ? v.sa6 : v.fa6; v.la6 = v.ta6; v.sa6 = math.lerprotate(v.fa6, v.ta6, v.pose_al); v.fa7 = v.pose_ch ? v.sa7 : v.fa7; v.la7 = v.ta7; v.sa7 = math.lerprotate(v.fa7, v.ta7, v.pose_al); v.fa8 = v.pose_ch ? v.sa8 : v.fa8; v.la8 = v.ta8; v.sa8 = math.lerprotate(v.fa8, v.ta8, v.pose_al); v.fa9 = v.pose_ch ? v.sa9 : v.fa9; v.la9 = v.ta9; v.sa9 = math.lerprotate(v.fa9, v.ta9, v.pose_al); v.fa10 = v.pose_ch ? v.sa10 : v.fa10; v.la10 = v.ta10; v.sa10 = math.lerprotate(v.fa10, v.ta10, v.pose_al); v.fa11 = v.pose_ch ? v.sa11 : v.fa11; v.la11 = v.ta11; v.sa11 = math.lerprotate(v.fa11, v.ta11, v.pose_al);",
+          "v.fa12 = v.pose_ch ? v.sa12 : v.fa12; v.la12 = v.ta12; v.sa12 = math.lerprotate(v.fa12, v.ta12, v.pose_al); v.fa13 = v.pose_ch ? v.sa13 : v.fa13; v.la13 = v.ta13; v.sa13 = math.lerprotate(v.fa13, v.ta13, v.pose_al); v.fa14 = v.pose_ch ? v.sa14 : v.fa14; v.la14 = v.ta14; v.sa14 = math.lerprotate(v.fa14, v.ta14, v.pose_al); v.fa15 = v.pose_ch ? v.sa15 : v.fa15; v.la15 = v.ta15; v.sa15 = math.lerprotate(v.fa15, v.ta15, v.pose_al); v.fa16 = v.pose_ch ? v.sa16 : v.fa16; v.la16 = v.ta16; v.sa16 = math.lerprotate(v.fa16, v.ta16, v.pose_al); v.fa17 = v.pose_ch ? v.sa17 : v.fa17; v.la17 = v.ta17; v.sa17 = math.lerprotate(v.fa17, v.ta17, v.pose_al);",
+          "v.fa18 = v.pose_ch ? v.sa18 : v.fa18; v.la18 = v.ta18; v.sa18 = math.lerprotate(v.fa18, v.ta18, v.pose_al); v.fa19 = v.pose_ch ? v.sa19 : v.fa19; v.la19 = v.ta19; v.sa19 = math.lerprotate(v.fa19, v.ta19, v.pose_al); v.fa20 = v.pose_ch ? v.sa20 : v.fa20; v.la20 = v.ta20; v.sa20 = math.lerprotate(v.fa20, v.ta20, v.pose_al); v.fa21 = v.pose_ch ? v.sa21 : v.fa21; v.la21 = v.ta21; v.sa21 = math.lerprotate(v.fa21, v.ta21, v.pose_al); v.fa22 = v.pose_ch ? v.sa22 : v.fa22; v.la22 = v.ta22; v.sa22 = math.lerprotate(v.fa22, v.ta22, v.pose_al); v.fa23 = v.pose_ch ? v.sa23 : v.fa23; v.la23 = v.ta23; v.sa23 = math.lerprotate(v.fa23, v.ta23, v.pose_al);",
+          "v.fa24 = v.pose_ch ? v.sa24 : v.fa24; v.la24 = v.ta24; v.sa24 = math.lerprotate(v.fa24, v.ta24, v.pose_al); v.fa25 = v.pose_ch ? v.sa25 : v.fa25; v.la25 = v.ta25; v.sa25 = math.lerprotate(v.fa25, v.ta25, v.pose_al); v.fa26 = v.pose_ch ? v.sa26 : v.fa26; v.la26 = v.ta26; v.sa26 = math.lerprotate(v.fa26, v.ta26, v.pose_al); v.fa27 = v.pose_ch ? v.sa27 : v.fa27; v.la27 = v.ta27; v.sa27 = math.lerprotate(v.fa27, v.ta27, v.pose_al); v.fa28 = v.pose_ch ? v.sa28 : v.fa28; v.la28 = v.ta28; v.sa28 = math.lerprotate(v.fa28, v.ta28, v.pose_al); v.fa29 = v.pose_ch ? v.sa29 : v.fa29; v.la29 = v.ta29; v.sa29 = math.lerprotate(v.fa29, v.ta29, v.pose_al);",
+          "v.fo0 = v.pose_ch ? v.so0 : v.fo0; v.lo0 = v.to0; v.so0 = math.lerp(v.fo0, v.to0, v.pose_al); v.fo1 = v.pose_ch ? v.so1 : v.fo1; v.lo1 = v.to1; v.so1 = math.lerp(v.fo1, v.to1, v.pose_al); v.fo2 = v.pose_ch ? v.so2 : v.fo2; v.lo2 = v.to2; v.so2 = math.lerp(v.fo2, v.to2, v.pose_al); v.fo3 = v.pose_ch ? v.so3 : v.fo3; v.lo3 = v.to3; v.so3 = math.lerp(v.fo3, v.to3, v.pose_al); v.fo4 = v.pose_ch ? v.so4 : v.fo4; v.lo4 = v.to4; v.so4 = math.lerp(v.fo4, v.to4, v.pose_al); v.fo5 = v.pose_ch ? v.so5 : v.fo5; v.lo5 = v.to5; v.so5 = math.lerp(v.fo5, v.to5, v.pose_al);",
+          "v.fo6 = v.pose_ch ? v.so6 : v.fo6; v.lo6 = v.to6; v.so6 = math.lerp(v.fo6, v.to6, v.pose_al); v.fo7 = v.pose_ch ? v.so7 : v.fo7; v.lo7 = v.to7; v.so7 = math.lerp(v.fo7, v.to7, v.pose_al); v.fo8 = v.pose_ch ? v.so8 : v.fo8; v.lo8 = v.to8; v.so8 = math.lerp(v.fo8, v.to8, v.pose_al); v.fo9 = v.pose_ch ? v.so9 : v.fo9; v.lo9 = v.to9; v.so9 = math.lerp(v.fo9, v.to9, v.pose_al); v.fo10 = v.pose_ch ? v.so10 : v.fo10; v.lo10 = v.to10; v.so10 = math.lerp(v.fo10, v.to10, v.pose_al); v.fo11 = v.pose_ch ? v.so11 : v.fo11; v.lo11 = v.to11; v.so11 = math.lerp(v.fo11, v.to11, v.pose_al);",
+          "v.fo12 = v.pose_ch ? v.so12 : v.fo12; v.lo12 = v.to12; v.so12 = math.lerp(v.fo12, v.to12, v.pose_al); v.fo13 = v.pose_ch ? v.so13 : v.fo13; v.lo13 = v.to13; v.so13 = math.lerp(v.fo13, v.to13, v.pose_al); v.fo14 = v.pose_ch ? v.so14 : v.fo14; v.lo14 = v.to14; v.so14 = math.lerp(v.fo14, v.to14, v.pose_al); v.fo15 = v.pose_ch ? v.so15 : v.fo15; v.lo15 = v.to15; v.so15 = math.lerp(v.fo15, v.to15, v.pose_al); v.fo16 = v.pose_ch ? v.so16 : v.fo16; v.lo16 = v.to16; v.so16 = math.lerp(v.fo16, v.to16, v.pose_al); v.fo17 = v.pose_ch ? v.so17 : v.fo17; v.lo17 = v.to17; v.so17 = math.lerp(v.fo17, v.to17, v.pose_al);",
+          "v.fo18 = v.pose_ch ? v.so18 : v.fo18; v.lo18 = v.to18; v.so18 = math.lerp(v.fo18, v.to18, v.pose_al); v.fo19 = v.pose_ch ? v.so19 : v.fo19; v.lo19 = v.to19; v.so19 = math.lerp(v.fo19, v.to19, v.pose_al); v.fo20 = v.pose_ch ? v.so20 : v.fo20; v.lo20 = v.to20; v.so20 = math.lerp(v.fo20, v.to20, v.pose_al); v.fo21 = v.pose_ch ? v.so21 : v.fo21; v.lo21 = v.to21; v.so21 = math.lerp(v.fo21, v.to21, v.pose_al); v.fo22 = v.pose_ch ? v.so22 : v.fo22; v.lo22 = v.to22; v.so22 = math.lerp(v.fo22, v.to22, v.pose_al); v.fo23 = v.pose_ch ? v.so23 : v.fo23; v.lo23 = v.to23; v.so23 = math.lerp(v.fo23, v.to23, v.pose_al);",
+          "v.fo24 = v.pose_ch ? v.so24 : v.fo24; v.lo24 = v.to24; v.so24 = math.lerp(v.fo24, v.to24, v.pose_al); v.fo25 = v.pose_ch ? v.so25 : v.fo25; v.lo25 = v.to25; v.so25 = math.lerp(v.fo25, v.to25, v.pose_al); v.fo26 = v.pose_ch ? v.so26 : v.fo26; v.lo26 = v.to26; v.so26 = math.lerp(v.fo26, v.to26, v.pose_al);"
+        ],
+        "animate": [
+          "pose"
+        ],
+        "initialize": [
+          "v.pose_t = 1.0; v.pose_ch = 0.0; v.pose_d = 0.0; v.pose_al = 1.0;",
+          "v.ta0 = 0.0; v.la0 = 0.0; v.fa0 = 0.0; v.sa0 = 0.0; v.ta1 = 0.0; v.la1 = 0.0; v.fa1 = 0.0; v.sa1 = 0.0; v.ta2 = 0.0; v.la2 = 0.0; v.fa2 = 0.0; v.sa2 = 0.0; v.ta3 = 0.0; v.la3 = 0.0; v.fa3 = 0.0; v.sa3 = 0.0; v.ta4 = 0.0; v.la4 = 0.0; v.fa4 = 0.0; v.sa4 = 0.0; v.ta5 = 0.0; v.la5 = 0.0; v.fa5 = 0.0; v.sa5 = 0.0; v.ta6 = 0.0; v.la6 = 0.0; v.fa6 = 0.0; v.sa6 = 0.0; v.ta7 = 0.0; v.la7 = 0.0; v.fa7 = 0.0; v.sa7 = 0.0; v.ta8 = 0.0; v.la8 = 0.0; v.fa8 = 0.0; v.sa8 = 0.0;",
+          "v.ta9 = 0.0; v.la9 = 0.0; v.fa9 = 0.0; v.sa9 = 0.0; v.ta10 = 0.0; v.la10 = 0.0; v.fa10 = 0.0; v.sa10 = 0.0; v.ta11 = 0.0; v.la11 = 0.0; v.fa11 = 0.0; v.sa11 = 0.0; v.ta12 = 0.0; v.la12 = 0.0; v.fa12 = 0.0; v.sa12 = 0.0; v.ta13 = 0.0; v.la13 = 0.0; v.fa13 = 0.0; v.sa13 = 0.0; v.ta14 = 0.0; v.la14 = 0.0; v.fa14 = 0.0; v.sa14 = 0.0; v.ta15 = 0.0; v.la15 = 0.0; v.fa15 = 0.0; v.sa15 = 0.0; v.ta16 = 0.0; v.la16 = 0.0; v.fa16 = 0.0; v.sa16 = 0.0; v.ta17 = 0.0; v.la17 = 0.0; v.fa17 = 0.0; v.sa17 = 0.0;",
+          "v.ta18 = 0.0; v.la18 = 0.0; v.fa18 = 0.0; v.sa18 = 0.0; v.ta19 = 0.0; v.la19 = 0.0; v.fa19 = 0.0; v.sa19 = 0.0; v.ta20 = 0.0; v.la20 = 0.0; v.fa20 = 0.0; v.sa20 = 0.0; v.ta21 = 0.0; v.la21 = 0.0; v.fa21 = 0.0; v.sa21 = 0.0; v.ta22 = 0.0; v.la22 = 0.0; v.fa22 = 0.0; v.sa22 = 0.0; v.ta23 = 0.0; v.la23 = 0.0; v.fa23 = 0.0; v.sa23 = 0.0; v.ta24 = 0.0; v.la24 = 0.0; v.fa24 = 0.0; v.sa24 = 0.0; v.ta25 = 0.0; v.la25 = 0.0; v.fa25 = 0.0; v.sa25 = 0.0; v.ta26 = 0.0; v.la26 = 0.0; v.fa26 = 0.0; v.sa26 = 0.0;",
+          "v.ta27 = 0.0; v.la27 = 0.0; v.fa27 = 0.0; v.sa27 = 0.0; v.ta28 = 0.0; v.la28 = 0.0; v.fa28 = 0.0; v.sa28 = 0.0; v.ta29 = 0.0; v.la29 = 0.0; v.fa29 = 0.0; v.sa29 = 0.0; v.to0 = 0.0; v.lo0 = 0.0; v.fo0 = 0.0; v.so0 = 0.0; v.to1 = 0.0; v.lo1 = 0.0; v.fo1 = 0.0; v.so1 = 0.0; v.to2 = 0.0; v.lo2 = 0.0; v.fo2 = 0.0; v.so2 = 0.0; v.to3 = 0.0; v.lo3 = 0.0; v.fo3 = 0.0; v.so3 = 0.0; v.to4 = 0.0; v.lo4 = 0.0; v.fo4 = 0.0; v.so4 = 0.0; v.to5 = 0.0; v.lo5 = 0.0; v.fo5 = 0.0; v.so5 = 0.0;",
+          "v.to6 = 0.0; v.lo6 = 0.0; v.fo6 = 0.0; v.so6 = 0.0; v.to7 = 0.0; v.lo7 = 0.0; v.fo7 = 0.0; v.so7 = 0.0; v.to8 = 0.0; v.lo8 = 0.0; v.fo8 = 0.0; v.so8 = 0.0; v.to9 = 0.0; v.lo9 = 0.0; v.fo9 = 0.0; v.so9 = 0.0; v.to10 = 0.0; v.lo10 = 0.0; v.fo10 = 0.0; v.so10 = 0.0; v.to11 = 0.0; v.lo11 = 0.0; v.fo11 = 0.0; v.so11 = 0.0; v.to12 = 0.0; v.lo12 = 0.0; v.fo12 = 0.0; v.so12 = 0.0; v.to13 = 0.0; v.lo13 = 0.0; v.fo13 = 0.0; v.so13 = 0.0; v.to14 = 0.0; v.lo14 = 0.0; v.fo14 = 0.0; v.so14 = 0.0;",
+          "v.to15 = 0.0; v.lo15 = 0.0; v.fo15 = 0.0; v.so15 = 0.0; v.to16 = 0.0; v.lo16 = 0.0; v.fo16 = 0.0; v.so16 = 0.0; v.to17 = 0.0; v.lo17 = 0.0; v.fo17 = 0.0; v.so17 = 0.0; v.to18 = 0.0; v.lo18 = 0.0; v.fo18 = 0.0; v.so18 = 0.0; v.to19 = 0.0; v.lo19 = 0.0; v.fo19 = 0.0; v.so19 = 0.0; v.to20 = 0.0; v.lo20 = 0.0; v.fo20 = 0.0; v.so20 = 0.0; v.to21 = 0.0; v.lo21 = 0.0; v.fo21 = 0.0; v.so21 = 0.0; v.to22 = 0.0; v.lo22 = 0.0; v.fo22 = 0.0; v.so22 = 0.0; v.to23 = 0.0; v.lo23 = 0.0; v.fo23 = 0.0; v.so23 = 0.0;",
+          "v.to24 = 0.0; v.lo24 = 0.0; v.fo24 = 0.0; v.so24 = 0.0; v.to25 = 0.0; v.lo25 = 0.0; v.fo25 = 0.0; v.so25 = 0.0; v.to26 = 0.0; v.lo26 = 0.0; v.fo26 = 0.0; v.so26 = 0.0;"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.psr.mannequin"
+      ],
+      "spawn_egg": {
+        "base_color": "#d9c7a5",
+        "overlay_color": "#4a6fa5"
+      },
+      "enable_attachables": true
+    }
+  }
+}

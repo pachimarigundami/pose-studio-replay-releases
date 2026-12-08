@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Pose Studio Replay",
+    "description": "Models for Pose Studio Replay (mannequins).",
+    "uuid": "71e9e20e-e6b8-4272-a5b7-7b51ca1f398d",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "265322df-3adb-458b-b5e0-c8beedced23f",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.psr.fogvolume.shape": {
+   "loop": true,
+   "bones": {
+    "volume": {
+     "rotation": [
+      0,
+      "-q.body_y_rotation",
+      0
+     ],
+     "scale": [
+      "q.property('psr:hx') / 50",
+      "q.property('psr:hy') / 50",
+      "q.property('psr:hz') / 50"
+     ]
+    },
+    "slices": {
+     "rotation": [
+      "v.fp",
+      "v.fy",
+      0
+     ]
+    }
+   }
+  }
+ }
+}

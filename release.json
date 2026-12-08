@@ -1,0 +1,1810 @@
+{
+ "version": "0.1.0",
+ "game": "1.26.60.05",
+ "levilamina": "26.60.8",
+ "notes": [
+  "First shared version: install it with the setup; it updates itself."
+ ],
+ "files": [
+  {
+   "path": "mod/manifest.json",
+   "sha256": "e3d4be8c369c5d3a6ad02a224e4e1bf7c3c8e28e9b29b2a5f8c5c2bf1fc8c3a1",
+   "size": 187
+  },
+  {
+   "path": "mod/pose_studio_replay.dll",
+   "sha256": "b61c6934b60c84c307fd5835561e419e9399547fb0ad0beafe7d35d8c494b5db",
+   "size": 5070848
+  },
+  {
+   "path": "mod/vanilla_particles/LICENSE.md",
+   "sha256": "ca18c0dede68ce24ea1cd6f9df0813579b6f9f979787983a50baec99345f975d",
+   "size": 222,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/LICENSE.md"
+  },
+  {
+   "path": "mod/vanilla_particles/README.txt",
+   "sha256": "5a89b2097afe7755fe01a3f754b54d89fbe44736e90684e0ae01b60af6e195de",
+   "size": 186
+  },
+  {
+   "path": "mod/vanilla_particles/particles/arrowspell.json",
+   "sha256": "0ef83fc6f584bec2b6f207d74b6e045cbd99b9d44e1991406946f52867f19a4b",
+   "size": 2661,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/arrowspell.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/balloon_gas.json",
+   "sha256": "63981fb960b77d55b1d53fb35d7f53cc5aafae5e20555e75351ab35d88585f0e",
+   "size": 2876,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/balloon_gas.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/basic_bubble.json",
+   "sha256": "7993a6bbf22abc1baabad79f26f82000c59a4c4f3de7e84af1235fcc97df442b",
+   "size": 2153,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/basic_bubble.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/basic_bubble_manual.json",
+   "sha256": "60b1eaad386e48da00c5c5bfe5a3cd9661496ec04b275377dede8764c42caed0",
+   "size": 1726,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/basic_bubble_manual.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/basic_crit.json",
+   "sha256": "a141a0ae4396a9cb81d0471728b45f08d7371c2e1fc7bbe7c4173bef245791ac",
+   "size": 2615,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/basic_crit.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/basic_flame.json",
+   "sha256": "3c1e31639c2b95b6147413c69e7fff19d0e9f2713fdbbd499b47af4cbaaf4fe1",
+   "size": 1401,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/basic_flame.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/basic_portal.json",
+   "sha256": "0d198bd0c98b0a74e218ffe129fd161c9b66e2477e4c8c9ea69e03be9b5f679b",
+   "size": 2060,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/basic_portal.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/basic_smoke.json",
+   "sha256": "4bf0682b980c0041892acffbb13c970fc4dc451f73a20498a87f2c98615504c4",
+   "size": 2229,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/basic_smoke.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/biome_tinted_leaves_particle.json",
+   "sha256": "e12e7d1c5186c710b09a4ed64b88f262464c777bb12fcd26de85a3c7b6ba1e93",
+   "size": 2509,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/biome_tinted_leaves_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/bleach.json",
+   "sha256": "542cb7895f4f877993d453770904fd108c605cafaf7c1c10413914ef5a62e8aa",
+   "size": 1416,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/bleach.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/block_destruct.json",
+   "sha256": "565bc67a7db2ebe7bb69e3af750d43598ed900b6ac4aea7aaac972542c904983",
+   "size": 2695,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/block_destruct.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/block_slide.json",
+   "sha256": "43a83117bc14d72e6e19275615c69f19c1b99b555ee892f92a69ebe8973e701a",
+   "size": 2693,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/block_slide.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/blue_flame.json",
+   "sha256": "bcc96eb5169b6c2992e0071dd17f5a749675438d6a916b80be8a4bff1d6509e4",
+   "size": 1401,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/blue_flame.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/breaking_item_icon.json",
+   "sha256": "7f13c74d0e2b48a107aadd3b9b74d928721ac313b578d0a90b35f76cbaef935e",
+   "size": 2973,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/breaking_item_icon.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/breaking_item_terrain.json",
+   "sha256": "0ed9cccca2159459fb1c17d749500d5f1816322dc1096c38f05d9162e26c9874",
+   "size": 2955,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/breaking_item_terrain.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/breeze_ground_particle.json",
+   "sha256": "60142c55fc54fe99bbcc08d6a956fbd52a82c14c5782b3a281d00577df908724",
+   "size": 2687,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/breeze_ground_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/breeze_wind_explosion.json",
+   "sha256": "499d06fff3838c930cb715579e4745cdf0d6756c361d52ceb621a0c9ba89a036",
+   "size": 1756,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/breeze_wind_explosion.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/bubble_column_bubble.json",
+   "sha256": "32ae5f47a674aea47c15ee4889c8e7f22c8e2114802f2951aba1c3cfab0487cb",
+   "size": 2213,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/bubble_column_bubble.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/bubble_column_down.json",
+   "sha256": "15c1d0c9208bafa6a351ed79679d15a176ae31667b276a7e98c9b5c6a61463c8",
+   "size": 2035,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/bubble_column_down.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/bubble_column_up.json",
+   "sha256": "92851a41562128e4dbb77190535e081403c60ed7f0f1b618fea92c129fdb71d1",
+   "size": 1878,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/bubble_column_up.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/camera_shoot_explosion.json",
+   "sha256": "f7708c45b6f82ee323a84659d079e2f9ff8e081a8c57f439a1e32139b6e98e3e",
+   "size": 1931,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/camera_shoot_explosion.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/campfire_smoke.json",
+   "sha256": "d366395f397ad6707cbbebef9fea5164bd5627d7bac08562339f36e931cccd7f",
+   "size": 1859,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/campfire_smoke.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/campfire_smoke_tall.json",
+   "sha256": "7c0c54baee12359eea5dc36f5a6db2256b5e7f6e6646e7d59c76d66d3437300e",
+   "size": 1864,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/campfire_smoke_tall.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/candle_flame.json",
+   "sha256": "e8fcf800cf350b0f5144ba0a2f0e5de717a7ff58eefe2e41fda531f99eeebffd",
+   "size": 1421,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/candle_flame.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/cauldron_bubble.json",
+   "sha256": "3863786770301f724b560ec26b6315693ad6d17c4c204a16aad143470ced5541",
+   "size": 1871,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/cauldron_bubble.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/cauldron_splash.json",
+   "sha256": "4bd8107165b5b72062aba2050969b26ed07e8894fb61b208bfa75bc99627c3b1",
+   "size": 2246,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/cauldron_splash.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/cauldronspell.json",
+   "sha256": "031a22f7cd72914fbfbda9d892e3aac0acb1ad967a5c215c500db50c5e6a0c50",
+   "size": 2791,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/cauldronspell.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/cherry_leaves_particle.json",
+   "sha256": "515b87c6bfccbffdc537b807c724ac2c7ad577bff5fe812db8841fcdaf398988",
+   "size": 2764,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/cherry_leaves_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/colored_flame.json",
+   "sha256": "22502131204c63915bbbf8962dccc996bf0c2bf084681da11bf8c5787fa7075a",
+   "size": 1706,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/colored_flame.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/conduit.json",
+   "sha256": "8c4d7311a6799e1174059b0061a4a2208c99d7ad23fe27aedd16886d8fc04211",
+   "size": 2019,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/conduit.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/conduit_absorb.json",
+   "sha256": "5b071ff0335666c712d99dd603dcc5272fb9ad4c3ab347751487ddc9fc852381",
+   "size": 2026,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/conduit_absorb.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/conduit_attack.json",
+   "sha256": "2fcebb804075d816043b5df471b00bbf532d4e885527a95f0908a1a7fbd2462c",
+   "size": 2166,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/conduit_attack.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/creaking_crumble_body.json",
+   "sha256": "6bc7efbca36bdf409860f99663fcd0da17ebdb21de4b33888f1ed8fc55926e59",
+   "size": 2047,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/creaking_crumble_body.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/creaking_crumble_head.json",
+   "sha256": "e6fab933cf968bab86787899b2cec09f647a90f8af88e20424d99133e1cef60c",
+   "size": 2055,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/creaking_crumble_head.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/creaking_heart_trail.json",
+   "sha256": "930100a1bae045f855ee9c0a2663edf741c1df643532b6a33720e6df20505d87",
+   "size": 1662,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/creaking_heart_trail.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/critical_hit.json",
+   "sha256": "4404bb7fb6286f69a4c00672e81d8eaf93e6d6248773bb7692dcda1e1cc2923b",
+   "size": 2811,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/critical_hit.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/crop_growth.json",
+   "sha256": "83ec47a5ee0deabf763b67c3786bd8d41c23cfc7ec50eaa793caba24ea628355",
+   "size": 1666,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/crop_growth.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/crop_growth_area.json",
+   "sha256": "09684a577cbd8fb5abf63de6415d749c0678cdef88f63f3f15ef106668c2fe0f",
+   "size": 1671,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/crop_growth_area.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/dolphin_move_particle.json",
+   "sha256": "169985e02eb510f9970504968cf9a267b39000aa3e32e9c32e990ba80a1622a2",
+   "size": 2338,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/dolphin_move_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/dragon_breath_fire.json",
+   "sha256": "3f598378e6aa5b33fdb2fa6a110165ac0d88700b29e2bcc412e8d2c310a171bd",
+   "size": 2549,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/dragon_breath_fire.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/dragon_breath_lingering.json",
+   "sha256": "dd5063b0624c26c6d82b9a8c05caf53b8ad969c85e5f963eaaaf29d67a766eb8",
+   "size": 2287,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/dragon_breath_lingering.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/dragon_breath_trail.json",
+   "sha256": "a57d44b8853bce7899f44cdc18da5265821c6e1e55c4a7983a7b67288b6ef664",
+   "size": 2010,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/dragon_breath_trail.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/dragon_death_explosion.json",
+   "sha256": "79f96fc68f3e41e93d8f9b9a6f32f935f85576b2f3fb7f59dc43a34a62fe93ca",
+   "size": 2133,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/dragon_death_explosion.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/dragon_destroy_block.json",
+   "sha256": "20a56b211f7be23f0ce0077306d34d870a484629b85bb0a28d41f29a0cdd6823",
+   "size": 1929,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/dragon_destroy_block.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/dragon_dying_explosion.json",
+   "sha256": "56547da748f694f5eae2f507c69a3db598467c7b6c304b011c84d44975196fcb",
+   "size": 1931,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/dragon_dying_explosion.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/dripstone_lava_drip.json",
+   "sha256": "75fc8c064f12cf0c6322d32637b77c4cf5afb7e8e3ac2cd238d0459936fe1f99",
+   "size": 2529,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/dripstone_lava_drip.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/dripstone_water_drip.json",
+   "sha256": "ec10ef5ad9f1a5af221ff99c6f87e65dc0f676d6c4ed9579329116a6271808b5",
+   "size": 2626,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/dripstone_water_drip.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/dust_plume.json",
+   "sha256": "e35e45af4e7785ef56337f88a5a9b82a46917ecdd9da749fd2885327ad13684c",
+   "size": 2411,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/dust_plume.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/electric_spark.json",
+   "sha256": "0fa201a359bf3d4dcee9e1746c9ff073a0669b029857151710d7116504ecfd28",
+   "size": 2054,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/electric_spark.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/enchanting_table_particle.json",
+   "sha256": "85b81f558661ad51d489e5f003c0b12182c25001619706ece353cbd2ef3b9208",
+   "size": 2160,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/enchanting_table_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/end_chest.json",
+   "sha256": "b2b1eff28a931b6ea4fc723900d5c553479e68a30a1d292d693fd78fecd4d5a0",
+   "size": 2992,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/end_chest.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/endrod.json",
+   "sha256": "4acd3d7f02b6f53fc81b92a628dee73004115ee389ff7fe7a5e59cd163cdb8b2",
+   "size": 2748,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/endrod.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/evaporation_elephant_toothpaste.json",
+   "sha256": "ddb26e03e218a2bfa26853239bcdac2eadd4423e0865a7e60085670559e677f1",
+   "size": 2719,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/evaporation_elephant_toothpaste.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/evocation_fang.json",
+   "sha256": "4e31251497be053ae5f347612ade25ac17748a700588131dc1d9d6740d209ee2",
+   "size": 2478,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/evocation_fang.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/evoker_spell.json",
+   "sha256": "a1ad21bbfbe812a96e628f8f5ab6b5b975616ed8664d82939d4b71106629e664",
+   "size": 2436,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/evoker_spell.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/explosion_cauldron.json",
+   "sha256": "7ae34c2e61be0f93a20bb41bec31990da91780608c4bdc3d8fa34884a01589c8",
+   "size": 2746,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/explosion_cauldron.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/explosion_death.json",
+   "sha256": "91843025f50c46bbe94ded329cf3c0a8f25247958923f7b6dda7b0e940b28144",
+   "size": 2868,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/explosion_death.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/explosion_egg_destroy.json",
+   "sha256": "59a179c2d2f376d4fd41b0e67adf82eca9d18d9b33d87b7492b85a6a599094fa",
+   "size": 2740,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/explosion_egg_destroy.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/explosion_eyeofender_death.json",
+   "sha256": "26acae09f0f9949e5e9daa3b8de026b53ee4e2c20071243f50e4e268c8a646ae",
+   "size": 2842,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/explosion_eyeofender_death.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/explosion_labtable_fire.json",
+   "sha256": "b7d64e6283a45c6086852952667e9eb420ff74058a1dd43e5fc39493ceeb8f5e",
+   "size": 2708,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/explosion_labtable_fire.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/explosion_level.json",
+   "sha256": "a1e7d794bfa3e8e47c0e5b47050d34b8d93f991011451656986377e2a5a3d412",
+   "size": 2851,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/explosion_level.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/explosion_manual.json",
+   "sha256": "9ba72c565d96558f36f62326395846dfb83718f0f81f88603a6d2812a1483946",
+   "size": 2741,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/explosion_manual.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/eye_of_ender_bubble.json",
+   "sha256": "f074cbfd371537fc908c4d3ac5be8d283c820c412939754916ead823d687cbd0",
+   "size": 1962,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/eye_of_ender_bubble.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/eyeblossom_close.json",
+   "sha256": "7a74b23a28f7b9533492330aa21b3189b7e97eb1d0230663352c5f76e9cf65e7",
+   "size": 1710,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/eyeblossom_close.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/eyeblossom_open.json",
+   "sha256": "f329fd25bbd0eeb8b18828f59af979dd461d21f9d3e5d6eb85cca65a9bd3c702",
+   "size": 1711,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/eyeblossom_open.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/falling_border_dust.json",
+   "sha256": "cb4d99690023dcd4db8aa64c5eccb35c38566be6fb4e307fb5aa90732f75cf44",
+   "size": 2379,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/falling_border_dust.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/falling_dust.json",
+   "sha256": "3157c90c3ab2fa01f9348e1094c0f944dfb56525aa2a80510240265583fb9278",
+   "size": 2357,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/falling_dust.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/falling_dust_concrete_powder.json",
+   "sha256": "ade2b40f079a4169023b1cf6a50023f26f04e40e59ce17dc737952ad7baa4f8e",
+   "size": 2399,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/falling_dust_concrete_powder.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/falling_dust_dragon_egg.json",
+   "sha256": "e06ede2d49930ae3c4b643dde8c9360c7ce6dd5de3d86fdbaee28dedec4150d3",
+   "size": 2326,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/falling_dust_dragon_egg.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/falling_dust_gravel.json",
+   "sha256": "1073ea2fb8bbf6fee3c6b4a60d5435ce0b181173d8fbc8a32eae7627d5201714",
+   "size": 2334,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/falling_dust_gravel.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/falling_dust_red_sand.json",
+   "sha256": "807165d0550c141a1ec6dd31be603df063cb125b47d68527c9cbc75b397151d8",
+   "size": 2336,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/falling_dust_red_sand.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/falling_dust_sand.json",
+   "sha256": "fffc178453074320cf42f1460dc13343d7fc7d64aae55f87b84dfbd8d2f54745",
+   "size": 2339,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/falling_dust_sand.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/falling_dust_scaffolding.json",
+   "sha256": "062d2988628af7e2d458ea44cc3aa6908fefeaa6b6f601cf0c8415e9911df353",
+   "size": 2339,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/falling_dust_scaffolding.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/falling_dust_top_snow.json",
+   "sha256": "c05327e762b683824bdfc2df038044109c13ddc8584f0a653b829c489b7dcc9e",
+   "size": 2324,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/falling_dust_top_snow.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/firefly_particle.json",
+   "sha256": "366f2522759b8ef5220067075911984d6c7779456521edcd4df3930aa8bc2d31",
+   "size": 2645,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/firefly_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/fish_hook.json",
+   "sha256": "49002310d04ba8422e313a8192da8583462f3b55fb5f90846032caf3ce8e6a28",
+   "size": 1952,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/fish_hook.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/fish_pos.json",
+   "sha256": "526b870ea420e9d3a97bcc8596d479ef6b4d23818a1c13ed7b06cc503b65705e",
+   "size": 1951,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/fish_pos.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/geyser_base.particle.json",
+   "sha256": "c07d41543439773582243bfc5f0915c7823d81c01756429aa4c739b3976e2366",
+   "size": 1921,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/geyser_base.particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/geyser_plume.particle.json",
+   "sha256": "9e158dd3130c3942639bcb3b83b688cec3607f5bc8d04248aa147a4b88df199c",
+   "size": 2539,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/geyser_plume.particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/geyser_poof.particle.json",
+   "sha256": "9beae9a9efdcebba661394bbfce89f416e637db816e537cc3dc29a37eba2a8c9",
+   "size": 1687,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/geyser_poof.particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/glow.json",
+   "sha256": "5d75f7ad2e262749ea59544d558072d0daee3eb243858b060c349d47edec2f42",
+   "size": 2046,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/glow.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/green_flame.json",
+   "sha256": "4cbba8f368871ab2c866edc67d2f5937f1a8ca7d21693887d318811f50e924ac",
+   "size": 1402,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/green_flame.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/guardian_attack.json",
+   "sha256": "3b6b4bffd3533657455d63b7d8fa79b5e170fc388b7acb38125dd84f20457ded",
+   "size": 1871,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/guardian_attack.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/guardian_water_move.json",
+   "sha256": "21765d0e08cc423c7540e6c528b7a3f6b500d2652bedf0f997ce5e92951779a4",
+   "size": 1900,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/guardian_water_move.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/heart.json",
+   "sha256": "5d5d8239ed95ae6d37ae35ab5fd3669b084a0ee481a6ce8fe15cec39a9bd28de",
+   "size": 1523,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/heart.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/honey_drip.json",
+   "sha256": "2daf3df9a33973713110e8c1c2541c0b51fbba1b2cf7a7c12c66e8280512ebb0",
+   "size": 2691,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/honey_drip.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/huge_explosion_lab_misc.json",
+   "sha256": "9fcbd420b926c53a4c84682b42c08472c3eea95423e6d9978408f1ac15fb66e8",
+   "size": 2137,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/huge_explosion_lab_misc.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/huge_explosion_level.json",
+   "sha256": "b3b20cc6666627367e0b9984fbf8aa515b3d581cf636b846d51a4ea3f26a5273",
+   "size": 2128,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/huge_explosion_level.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/ice_evaporation.json",
+   "sha256": "1075ecc86e97ac42635dfdb63e3dbabadac88557091e894fca13b06d37fc3b61",
+   "size": 2578,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/ice_evaporation.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/infested_ambient.json",
+   "sha256": "52208ae7ca65606c4148a00ed2c2cc509d0ae938c393f86b726851dbd3be38ea",
+   "size": 1993,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/infested_ambient.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/infested_emitter.json",
+   "sha256": "cc7aba08e79000192f88e55a98893632d9a3c35f7a1d6d7233b3c2ffce17e474",
+   "size": 2029,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/infested_emitter.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/ink.json",
+   "sha256": "93070859b7172c39548616ff444deff8c6faf0e5328665054f894633d0a301eb",
+   "size": 2957,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/ink.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/knockback_roar.json",
+   "sha256": "980a88c935336863fd6b76c527ef01bc9cec3161be10fe7bbe40912d3a9559da",
+   "size": 2426,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/knockback_roar.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/lab_table_heatblock_dust.json",
+   "sha256": "0e3f5ddbf678aea54ba52ae5b2105db5baa716d1a2bda7cff7b93dccb1e01a86",
+   "size": 2114,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/lab_table_heatblock_dust.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/lab_table_misc_mystical.json",
+   "sha256": "19be5253395abe76bd8a72b74312e32b8918b58596aa79289a4d5ebefcd060c6",
+   "size": 2009,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/lab_table_misc_mystical.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/large_explosion_level.json",
+   "sha256": "060797eb40d73c98c1044c7876c24b73680856a73c955b09ac49960bafcd8b06",
+   "size": 1924,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/large_explosion_level.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/lava_drip.json",
+   "sha256": "27150761497661ca65e3bb118ee98443cce86d9fe6240b88abcc9aa211a68c69",
+   "size": 2308,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/lava_drip.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/lava_particle.json",
+   "sha256": "461c5c3b2a434fa3b663c2291903c9b757fdba58f7aeb3c2723385a0cef25fc7",
+   "size": 2573,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/lava_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/llama_spit.json",
+   "sha256": "eb2f1e46dc43a70b7ab6796bcb95a3e075cfa48ff268640ca80d47eb7e53bb5e",
+   "size": 2594,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/llama_spit.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/magic_critical_hit.json",
+   "sha256": "50d7a6b70a4413f21f6f9f27598e307b7f498edc5f399dd52079812f29db722c",
+   "size": 2388,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/magic_critical_hit.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/magnesium_salts.json",
+   "sha256": "5733f5b4b53d4d86c81ec4bb86020c74477956f5df693993b915f4d4b2ba60b3",
+   "size": 2713,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/magnesium_salts.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/mob_block_spawn.json",
+   "sha256": "ebf994b2b11412dbf7b2eafc5c721d9ba38aa9062dc1ee7b1c8e6124df9974c5",
+   "size": 3184,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/mob_block_spawn.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/mob_portal.json",
+   "sha256": "7a4f43408fb4d0ccc95b1b1acad2f034a109b79ac385901053ffce86877f4a5a",
+   "size": 2248,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/mob_portal.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/mobflame.json",
+   "sha256": "aadd95fb1756733009fe233d2702553a1d14521acfe512e91f852da1bd6bf959",
+   "size": 1811,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/mobflame.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/mobflame_single.json",
+   "sha256": "65ff7bf24246d5100cc5937d96795a01ba14c977edb75fed62dfebc5d2a0466e",
+   "size": 1658,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/mobflame_single.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/mobspell.json",
+   "sha256": "f10407dc1ad4c5e300d64d55b4b5fa3796e2079b1496809f01c42a19bff967b8",
+   "size": 2720,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/mobspell.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/mobspell_ambient.json",
+   "sha256": "f87fe6d41bf1e94207a03ab2a1a0cc8a269d1cc4ddce7a5ab7d449ffacf61265",
+   "size": 2669,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/mobspell_ambient.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/mobspell_lingering.json",
+   "sha256": "1825fc50ed2364e3c319fb06dfd709150f0d053f31cbb63fcb3af867311fb9bf",
+   "size": 2838,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/mobspell_lingering.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/mycelium_dust.json",
+   "sha256": "3f18e7def40ac7218cfedd98e40467bbd2d08b944177967eb925772865b70f0c",
+   "size": 2007,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/mycelium_dust.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/nautilus_bubbles.json",
+   "sha256": "e9846d4e637c24c6c69179ea5517dd01b6b0f6c21287ed22ceffb67e0798355a",
+   "size": 2357,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/nautilus_bubbles.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/nectar_drip.json",
+   "sha256": "a40cca17f6d658d6693be65c030da140b894a72fc7f47a249171edd71a3be08a",
+   "size": 2262,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/nectar_drip.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/note.json",
+   "sha256": "c5792dcaaf63e696a1ec8f9a34e445aa21111ef6d2fe0352afc6c82be6b0d64c",
+   "size": 1821,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/note.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/noxious_gas_particle.json",
+   "sha256": "f2cd805edba3c398eb30bddb4ffaa667d207f2055fe95e83121281acaf309980",
+   "size": 1940,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/noxious_gas_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/obsidian_glow_dust.json",
+   "sha256": "d7139580663d018a6502c711920558ccadb19dc58ac9f92149bce27d26fdde2e",
+   "size": 2366,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/obsidian_glow_dust.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/obsidian_tear.json",
+   "sha256": "45c901ed80594ee56a02032224ad589813ff694f6e001f911a1efd4b3160d53b",
+   "size": 2266,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/obsidian_tear.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/ominous_spawning_particle.json",
+   "sha256": "adb1dee6220444f011d49a88af0992e0f4fc45eb59542158b144deb8727c87d9",
+   "size": 2241,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/ominous_spawning_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/oozing_ambient.json",
+   "sha256": "8c6bb56d736d5107422e3ab1ee26830e16c34176bde5adfc9823c57d059df0e1",
+   "size": 1774,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/oozing_ambient.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/oozing_emitter.json",
+   "sha256": "8ff9bcba0d289e3082aeecd83886783d6c73738a53d1fa7a7af5aee3e32b8e4a",
+   "size": 1774,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/oozing_emitter.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/orange_poplar_leaves_particle.json",
+   "sha256": "4904b504084125eccf2ff1ccbb67906eeff7baf00da06da9b9c350f605416b26",
+   "size": 3529,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/orange_poplar_leaves_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/pale_oak_leaves_particle.json",
+   "sha256": "02f9523f3995fa55861ee73157d51184684f32b325cb4ef7f3b5ca6572c55cc4",
+   "size": 2794,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/pale_oak_leaves_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/pause_mob_growth.json",
+   "sha256": "ca882cb720f72712a598f0d1c537615e52b65cb3a994a42563985b65baba4d39",
+   "size": 1309,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/pause_mob_growth.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/phantom_trail.json",
+   "sha256": "c2780f7f5283bcfe6eb812f5841c5143a1d2152c9a631b9c99ac1440092a0771",
+   "size": 2033,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/phantom_trail.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/portal_directional.json",
+   "sha256": "881b91933372634dc23bb5b889d37330ef42a49aacfe598b368b3bbdcc741629",
+   "size": 2292,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/portal_directional.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/portal_east_west.json",
+   "sha256": "96888102e8e19210eab00a0a9581d5758833c549b587d7e5c54e4c839f97da73",
+   "size": 2636,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/portal_east_west.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/portal_north_south.json",
+   "sha256": "e358aaa3ce575059afd46b6471b4a5ebdcd8bc59af49f87ca15af34ab58bf875",
+   "size": 2638,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/portal_north_south.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/portal_reverse.json",
+   "sha256": "9310265657403c61e921a4f5557abb00904dd09c487d3345292d9bcf3b7446aa",
+   "size": 2893,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/portal_reverse.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/raid_omen_ambient.json",
+   "sha256": "bb060a02a7a80ff9d4954e5c775f11f3a9d74993273cdd3ddfbd9a4ad4900d98",
+   "size": 1995,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/raid_omen_ambient.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/raid_omen_emitter.json",
+   "sha256": "021404f14ce846e9b926aa3153c4b2d697281f98138eb59d6437572af49ec1e1",
+   "size": 2031,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/raid_omen_emitter.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/rain_splash.json",
+   "sha256": "a886d68a53ad02e1016b24e4b490c89e728c9ec01f753435abe58a3476123f04",
+   "size": 1995,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/rain_splash.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/red_poplar_leaves_particle.json",
+   "sha256": "0b2fb545e18c4e4b6b211814b22602d1de8dadad28564d586c862babe3780ccb",
+   "size": 3523,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/red_poplar_leaves_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/redstone_ore_dust.json",
+   "sha256": "22ac940af588c7b51901af66267e39e21c8a26b54c997c9506a65bf9621c3d85",
+   "size": 2359,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/redstone_ore_dust.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/redstone_repeater_dust.json",
+   "sha256": "3de5cdae8fa92845bfb5fb77f7de17f7759eebae5a6d7b4945790280311d5983",
+   "size": 2370,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/redstone_repeater_dust.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/redstone_torch_dust.json",
+   "sha256": "fcc9520a8808b87ee112c3620e663f0347fc0ffcb8c4321aedd209732042c07d",
+   "size": 2367,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/redstone_torch_dust.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/redstone_wire_dust.json",
+   "sha256": "4d6ed6845d52f607bce3456fbdddbb2b8c8b9128f8024a00c6c6def3ddcb4757",
+   "size": 2360,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/redstone_wire_dust.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/reset_mob_growth.json",
+   "sha256": "0efab837ba70c8d74d95ce19d9580989b98c49b866bdb14664115ec16c8f54d0",
+   "size": 1307,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/reset_mob_growth.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/rising_border_dust.json",
+   "sha256": "25c62552f9c391f34506af3bc784f5d433647df4e9c8fc2cfd102a7f92b33f22",
+   "size": 2375,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/rising_border_dust.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/sculk_charge.json",
+   "sha256": "1ac6d690986a3294b39d7a11970d2227ab3f07f84e431561b4acb151c46064fb",
+   "size": 2224,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/sculk_charge.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/sculk_charge_pop.json",
+   "sha256": "5f5222cd64d62ddb22e911e34a0a437b90fb35cf2a06e919b6453bee804e6316",
+   "size": 2182,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/sculk_charge_pop.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/sculk_sensor_redstone_particle.json",
+   "sha256": "f2966b86a98ef804ec450e8ea55f302048db14a0b342c6646f2953a8a7bad4ab",
+   "size": 2769,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/sculk_sensor_redstone_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/sculk_soul.json",
+   "sha256": "cc8fa2622fbb9c2a24bf3d6ded6e46bf59b250622d0c2db05c5ca474f9268654",
+   "size": 2348,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/sculk_soul.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/shriek.json",
+   "sha256": "29663beac742a39f1234a2f737a6696b971788c130aebfa74ad4126a270d9a84",
+   "size": 1407,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/shriek.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/shulker_bullet.json",
+   "sha256": "a805fc1caef7b7bcfd6377509f14101919707fe30aabc5e2211bb2d68f487fa8",
+   "size": 2755,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/shulker_bullet.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/silverfish_grief.json",
+   "sha256": "17d77e46ac160d08d52140ebb8e14905fb85d0d5a42c0cf8296d2cc7dd7b0f96",
+   "size": 2908,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/silverfish_grief.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/small_flame.json",
+   "sha256": "d21a981f3ce84ef1e60d923e7716610ffe6db7f6b5ee8a4176ddaa7374e14598",
+   "size": 2331,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/small_flame.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/small_soul_fire_flame.json",
+   "sha256": "60ad480a80e7e03535e9610cbd35224a3665fd510eb3f896a2aac32a688f860c",
+   "size": 2333,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/small_soul_fire_flame.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/smash_ground_particle.json",
+   "sha256": "31a6bdbace310b72d3e8758dc415d2d851c0d62db30276fe854b6959b4b3c300",
+   "size": 3550,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/smash_ground_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/smash_ground_particle_center.json",
+   "sha256": "24eefee5bba75de970ebc953c993152725d317b2e9a4680ecbab13f8c9929196",
+   "size": 3457,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/smash_ground_particle_center.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/sneeze.json",
+   "sha256": "f44e731dd011927318fa85b867424055ca8ae577ea1bf3b70eec6f65d79f1559",
+   "size": 1848,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/sneeze.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/snowflake.json",
+   "sha256": "a88a1c40d04c46bcc00391ec1e6cbdbf4601c2666c637312d3e35a24558f281a",
+   "size": 2224,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/snowflake.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/sonic_explosion.json",
+   "sha256": "a54a945ad9b20b1b9c669f433afd23ad8112b36947c14bad7e3601b1bcbd72b5",
+   "size": 2228,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/sonic_explosion.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/soul.json",
+   "sha256": "afb44736879eb62f755f4a27a85e0521d0d29277f861ea5e27c28e239f260d51",
+   "size": 2048,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/soul.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/sparkler.json",
+   "sha256": "b1cb630b17989f6e1b6316766cb95a3d61089e0fdd3d24be3e827efe84baf169",
+   "size": 2627,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/sparkler.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/splashpotionspell.json",
+   "sha256": "2ffa7287b03538d6ee1d244ea66bc6abc849812c3a0701c23f3468cdd7f63ef1",
+   "size": 3584,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/splashpotionspell.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/sponge_absorb_bubble.json",
+   "sha256": "8b66d0ffdffb5d8fb143caea4343a12f4be616d3668d84f09daa27268c089bf2",
+   "size": 1962,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/sponge_absorb_bubble.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/spore_blossom_ambient_block_actor.json",
+   "sha256": "58fcf57b6a4356853654976b91aa26334f37574e9b82a791b4b376bd40a58ae3",
+   "size": 1985,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/spore_blossom_ambient_block_actor.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/spore_blossom_shower.json",
+   "sha256": "9d06f6458ad535b6bbc2e401fe7ff1681da605d8e691f778325beee690b7749e",
+   "size": 2595,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/spore_blossom_shower.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/squid_flee.json",
+   "sha256": "f798cb8942a5cf4841d73b28ef5736adab5ee4f4014418ad3f68740a928d7206",
+   "size": 1866,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/squid_flee.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/squid_ink_bubble.json",
+   "sha256": "edb2d86b3553a64f84a0d65065af02c25d4f38f366baeea5dce5b3c6559257bc",
+   "size": 2271,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/squid_ink_bubble.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/squid_move.json",
+   "sha256": "462affc97314fd889d77a9bc2a9c3c46f0c055642426ef05c45c3e3f547460f6",
+   "size": 2228,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/squid_move.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/stunned.json",
+   "sha256": "b33bbd69f99d62d815b3c7af56f8126ee389852a323bdff65a0a738239725ec5",
+   "size": 2467,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/stunned.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/sulfur_bubble_particle.json",
+   "sha256": "e9bd370a0b05350f19594f1a48b898f16785fd2def94f1c00c15f0be10cd7b5e",
+   "size": 2472,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/sulfur_bubble_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/sulfur_cube_particle.json",
+   "sha256": "6a604c51c474176447b55e98d0dbc3de8d392c3316cf3d78db2c1dad90e49b4d",
+   "size": 1835,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/sulfur_cube_particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/totem.json",
+   "sha256": "f7b9ac8da241139a595403e61c465908f336cf97d4c7b455f8fe02038205426a",
+   "size": 2844,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/totem.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/totem_manual.json",
+   "sha256": "88ad76a75757dacbb7bce3b081d000648d51b5f62310190b8c8ed722b9771356",
+   "size": 2786,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/totem_manual.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/trial_omen_ambient.json",
+   "sha256": "8810b591cb17fc0f92983c13c14ab0afc9ebe4e2361801fcb0df5f7e90d58ba4",
+   "size": 1997,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/trial_omen_ambient.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/trial_omen_emitter.json",
+   "sha256": "3fce42f65e96b6263ad696bf8700e770339131b3433dc49b6c7ce82d770277ef",
+   "size": 2033,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/trial_omen_emitter.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/trial_omen_single.json",
+   "sha256": "421715a44666fe0c40aaed41dd72a8707ffcb170539920b5e15447b59d2ff115",
+   "size": 2303,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/trial_omen_single.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/trial_spawner_detection.particle.json",
+   "sha256": "d8d089351f906609c24cf5ae7a5fa77b313c1234ccf37938f07359736c3dcfbe",
+   "size": 2988,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/trial_spawner_detection.particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/trial_spawner_detection_ominous.particle.json",
+   "sha256": "4ea6c2d9beb13d4bc867761650bafe8dd91f9b0c4d25d639897a2183f5afb4a7",
+   "size": 3004,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/trial_spawner_detection_ominous.particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/underwater_torch_bubble.json",
+   "sha256": "4bb45ccc89cb65514b7902640506ed98b5bc74813a61c01e12833ccae7fdb7b5",
+   "size": 1959,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/underwater_torch_bubble.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/vault_connection.json",
+   "sha256": "afcdc195b30a82d41e1c113fb955f80d3b760fd9edcc7e8be16442cb21eeed9b",
+   "size": 2091,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/vault_connection.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/vibration_signal.json",
+   "sha256": "b0691519272955de793dd367adfa3f43a3449bb44bb44cf2ec7805b7a3d41a62",
+   "size": 2486,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/vibration_signal.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/villager_angry.json",
+   "sha256": "5e6e312f64f57258f4bf7696bf4b8d6a666ce46357d9ce8e661c411f92042611",
+   "size": 1424,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/villager_angry.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/villager_happy.json",
+   "sha256": "4bc5944a7e7be7cf2363b5c6df0954416bdbc9c28aee984cde3f143cc5ac8257",
+   "size": 1599,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/villager_happy.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/warden_dig.particle.json",
+   "sha256": "b1a81a4d79e43f930fc410636f2fd48bd13838dacf593de2c22d75734da21984",
+   "size": 2715,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/warden_dig.particle.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/water_drip.json",
+   "sha256": "7e40491ffd2fb796ae0daed1701ff8a2f596d6f99d9a3d67b7ed19f26a228005",
+   "size": 2511,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/water_drip.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/water_evaporation_actor.json",
+   "sha256": "b0175f1df9e4fc74a074b7e7dbcd72364d0038caba4cce0f35cb5a1b785285a8",
+   "size": 2951,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/water_evaporation_actor.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/water_evaporation_bucket.json",
+   "sha256": "a2668877713cb14400676fea2fab40fb23c0f4b7c419b02cd7bc9a8db74f246e",
+   "size": 2720,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/water_evaporation_bucket.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/water_evaporation_manual.json",
+   "sha256": "32a395b772a35f355aed5b75e6e0a289a431c49646657c2ed6ae27af5a2cce15",
+   "size": 2590,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/water_evaporation_manual.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/water_splash.json",
+   "sha256": "ee45bbd96ee255af25c42bc499789f3c25e752b363340ccc2d84ad4d65deeda6",
+   "size": 2282,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/water_splash.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/water_splash_manual.json",
+   "sha256": "bf26036e477f0ad462b28a77f13d9c468181e9676d0f5599349ee922af50566d",
+   "size": 2115,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/water_splash_manual.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/water_wake.json",
+   "sha256": "ca9f4d152b80a4b478f599c1ff4d06f8e7ec464da539f78f25903f3e04e3fc66",
+   "size": 1739,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/water_wake.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/wax.json",
+   "sha256": "31097369381aa7c68687ccd07124d49d2333b744cb4861495aff58bd22d09fe4",
+   "size": 2220,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/wax.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/weaving_ambient.json",
+   "sha256": "fce65d00ad1682b4a7bbcf7c960c94dd98a4a8987c63d60abfff1c02285b1540",
+   "size": 1770,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/weaving_ambient.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/weaving_emitter.json",
+   "sha256": "35c749aa86d53a9ef656ddd2432809ca05ce1d93ba551988e7e7ee78990e88a5",
+   "size": 1770,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/weaving_emitter.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/white_smoke.json",
+   "sha256": "f2c731b6bbe2f6749ce139c5bad829191045da3fbf5e397678060a9558f40bc7",
+   "size": 2288,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/white_smoke.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/wind_charged_ambient.json",
+   "sha256": "9df9a5be89386ba801fcbec73e94eaf7d212b2a19da1fb40d7584fe1c3de85c9",
+   "size": 1537,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/wind_charged_ambient.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/wind_charged_emitter.json",
+   "sha256": "dfc0fb6ee9182091cc6e0e4639f3f3fb569dce2c85b3d2e3f0ebdb2f81d244d4",
+   "size": 1537,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/wind_charged_emitter.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/wind_explosion.json",
+   "sha256": "c87375b8ed1427696baa52dcc3aab5030ce494ef929585de8b3a03a478857505",
+   "size": 1748,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/wind_explosion.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/witchspell.json",
+   "sha256": "474fe28c6b82c4e5fb8eef03d323d293e5013bd76dfdcce5c15e292ceae586b5",
+   "size": 2897,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/witchspell.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/wither_boss_invulnerable.json",
+   "sha256": "0ff6e6868ac1ae46594a43e74424b8ce18fdf63fe0c943f6b3f5117ba555642b",
+   "size": 2617,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/wither_boss_invulnerable.json"
+  },
+  {
+   "path": "mod/vanilla_particles/particles/yellow_poplar_leaves_particle.json",
+   "sha256": "a9ccdbbd2878cccb1a5144d995e6be5c2dc9644a381bbe68ce9170e778dff015",
+   "size": 3529,
+   "url": "https://raw.githubusercontent.com/Mojang/bedrock-samples/15701fa9c13923f12662984c32c124327e40e3d3/resource_pack/particles/yellow_poplar_leaves_particle.json"
+  },
+  {
+   "path": "packs/PoseStudioReplay_BP/entities/backdrop.json",
+   "sha256": "c26dcb5e12907d78a944ebf14fea9fc65be2c31b0bc5560f1192cccd85472405",
+   "size": 1214
+  },
+  {
+   "path": "packs/PoseStudioReplay_BP/entities/fogvolume.json",
+   "sha256": "d0bafbce8cd4318f005e128ea9ab76c81a1e5e9e18af6fe9c213412d29037449",
+   "size": 2023
+  },
+  {
+   "path": "packs/PoseStudioReplay_BP/entities/mannequin.json",
+   "sha256": "9ca0ed16e147016a9764ccde3f68dbb4fdf1e33584a4c79b89616e78d1ffc8cc",
+   "size": 7376
+  },
+  {
+   "path": "packs/PoseStudioReplay_BP/entities/still.json",
+   "sha256": "1a8898e572e5954737a7a8ed73eb2a749a0c7dd5b5463872e6e821df84d71c79",
+   "size": 3341
+  },
+  {
+   "path": "packs/PoseStudioReplay_BP/manifest.json",
+   "sha256": "1465408163e586fd563154a1ff4c33dc5fe52a23307b15df7d8c9ccc06d594b0",
+   "size": 919
+  },
+  {
+   "path": "packs/PoseStudioReplay_BP/scripts/main.js",
+   "sha256": "93356578f89d804dda445aec31bf8fbb7ca79c0d9e6278344c762b8488a106e6",
+   "size": 154336
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/animations/backdrop.animation.json",
+   "sha256": "79842acd61771f06a9fd3bf139cd49802d1045a71bb571fd812b55d4c2e55271",
+   "size": 347
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/animations/fogvolume.animation.json",
+   "sha256": "8b15a66b39af3c6c0b45ebed59fbe8d4a3ac2cfc0fbe29d5ba6d04cb0c5fa0a3",
+   "size": 462
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/animations/mannequin.animation.json",
+   "sha256": "1f89173cc85323533a1562fe110182c847108d01721baf72dd80e40d66286ddb",
+   "size": 3260
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/animations/still.animation.json",
+   "sha256": "d71af9610c3dca652211a6399693a87d78b672639dfbec04ea2b3cd6b0ea7855",
+   "size": 388
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/entity/backdrop.entity.json",
+   "sha256": "a9c97f85223f3b80af657b45d597d4728e4d0faa02c3e0a4c398250fd5f48766",
+   "size": 692
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/entity/fogvolume.entity.json",
+   "sha256": "ce956c10849513d2faae47b4eb772f9f7066fc024c89481fc90e695f8867a36f",
+   "size": 1246
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/entity/mannequin.entity.json",
+   "sha256": "46eaa2d6bc504d8cc882a4373d22e1aaced50ff1c6974820a66248ffa851c82a",
+   "size": 18673
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/manifest.json",
+   "sha256": "c54a76259107108715c0ecc9c2890b28c5442e6e4d431a010388df22d989d38c",
+   "size": 516
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/models/entity/backdrop.geo.json",
+   "sha256": "9e8f6e0031c9cd130861aa6042930656ef8a472f72c21366243195ddfd15df39",
+   "size": 11055
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/models/entity/fogvolume.geo.json",
+   "sha256": "8ddb280de6eab88a899f676b79c8329be915ff4100a4ddb8f4462e4bd81a94c9",
+   "size": 12803
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/models/entity/mannequin.geo.json",
+   "sha256": "354020c0dc68f86e3dbebe839f82a1452366287c30af63795029dcf227e1b367",
+   "size": 8608
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/models/entity/still.geo.json",
+   "sha256": "eff9cd8842f9015ecd19a482fcfbabe943e7bcb4ff959c4fac0988494bb8cee0",
+   "size": 991
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_angry.json",
+   "sha256": "9f3449e023ba8d2ceb9f5f79a3eb51b9413df2af804c6612706ecd07eeeb36b6",
+   "size": 1919
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_bubble.json",
+   "sha256": "cc5829e5f299857c1b9ced17b861085b806cb0782f6d057b3d1c893c9cc49e11",
+   "size": 1920
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_crit.json",
+   "sha256": "7f12bae00e05b25e819934a7f9728d888ef16f8ce86e05c36fc93028973c73a2",
+   "size": 1918
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_drip.json",
+   "sha256": "84b5728596e65bb14b2af6e11806815ca56daeebfcbe5d2e5d795e08457a185c",
+   "size": 1918
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_ember.json",
+   "sha256": "bab9a787320b582ad79ad9e75a816e427506f0f6dbcae13e62f161340cc9e4ec",
+   "size": 1866
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_flame.json",
+   "sha256": "4e980079e95b160960e239c0cafed5948d43ee82f914fb2de952fcebb8968cca",
+   "size": 1866
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_glow.json",
+   "sha256": "3cbbbaef96ebdadce5d0c8ecf293fb5f6de5d92f23909ab7256b2acde31d2a35",
+   "size": 1868
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_glyph.json",
+   "sha256": "9a65074de0d08fa8497091453131d8edfd6df7e741f4d33171d5efd5429f7330",
+   "size": 1867
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_happy.json",
+   "sha256": "00d8656440e9b02bfc02f0390c0291a73f14d6b90be1549700625a67918e3cdc",
+   "size": 1867
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_heart.json",
+   "sha256": "0673e2fe777ca15b4bdcbf1d66f8924753e1fed766fe9d8d8997a15269035156",
+   "size": 1919
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_magic.json",
+   "sha256": "7ed887ff8729e9af6c9b33ebda87361107884b7c8efed85889b04dfa736ecdb8",
+   "size": 1867
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_note.json",
+   "sha256": "25bd4693dfc71b35a1d930cec7c490f09e285db2d0b60ee44b8c0a470c89afd9",
+   "size": 1918
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_smoke.json",
+   "sha256": "3216e1753d90ac320a8e6aa3c038251ccfcabaa116707deaa29c101859b02db2",
+   "size": 2192
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_spark.json",
+   "sha256": "1fc70ece659030c572ae913d6ab141b5f83841c238b1fe69c7dc245522063dfd",
+   "size": 2138
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_sparkle.json",
+   "sha256": "a3ba5171bcd0a46f6c60436a7ea2c61ad8bad5b9d259bbd5beb3cb53c07193b0",
+   "size": 2140
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/particles/psr_spell.json",
+   "sha256": "85e63d9ce9bc3a2a5e032488de4d66622fecbab56dc17d87598240553793abe1",
+   "size": 2140
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/render_controllers/backdrop.render_controllers.json",
+   "sha256": "ba2f22d4cd941f712e8b962e3bb4a5b8e2155c10388f6699081e54f2da0d2544",
+   "size": 487
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/render_controllers/fogvolume.render_controllers.json",
+   "sha256": "974db1848d8877d5f3bc285543dfa637905b76a67dc43dc98d8ace73d4fc538b",
+   "size": 757
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/render_controllers/mannequin.render_controllers.json",
+   "sha256": "836267331bd80e121cafc5fd603fcd771422dd86483f8fd3e9da39cc0d4ec552",
+   "size": 1903
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/clear.png",
+   "sha256": "8d447892b6efbc450beab391a7003090694cfcd0014d20766150112cab1675a0",
+   "size": 96
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_1.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_10.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_11.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_12.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_13.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_14.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_15.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_16.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_17.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_18.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_19.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_2.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_20.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_21.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_22.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_23.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_24.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_25.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_26.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_27.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_28.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_29.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_3.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_30.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_31.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_32.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_4.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_5.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_6.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_7.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_8.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr/skin_9.png",
+   "sha256": "063873ba1ae83e213ea8b91be3e82421f43694b048c2e52205a9e1f7e233d76a",
+   "size": 210
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr_backdrop/backdrop_green.png",
+   "sha256": "11a686910f81b010a7db869d5a802b5dafa7639f435e3a797cba61e6f07109ab",
+   "size": 73
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr_backdrop/backdrop_magenta.png",
+   "sha256": "7bfe4476b679eead44154a74fbbeb74a55cd8ee5b3ecdc5bd5952de7115da9d0",
+   "size": 72
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr_fog/fog_0.png",
+   "sha256": "af36c7366e53c4e50c54e88c29ebf5527c53c3ea64e0439d67c2fd98a36ed02f",
+   "size": 778
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr_fog/fog_1.png",
+   "sha256": "5aa0996d645df972482ae24bc3e9b2cdf4779cc53a1c4cd00fc92ef026f64dd4",
+   "size": 886
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr_fog/fog_2.png",
+   "sha256": "46f0d2dc635e7a5f1766061dab1866da9da2655c266672b4a4474d79de4e45d4",
+   "size": 1011
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr_fog/fog_3.png",
+   "sha256": "8568523acdc5a2d6c0ed3c99335e03e50f14dae8c14a3f3fbc12310a350f0cab",
+   "size": 1187
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/entity/psr_fog/fog_4.png",
+   "sha256": "f7b84c55e5e3d059b6efb84ea9222caf2d074bdc2203948a0e94c8287980fb0f",
+   "size": 1212
+  },
+  {
+   "path": "packs/PoseStudioReplay_RP/textures/particle/psr_white.png",
+   "sha256": "1e62ec5b106dab85d2dce19f55261a84c778ae53aafe343a3f6bd9cb2b7e1cd4",
+   "size": 79
+  }
+ ],
+ "loader": [
+  {
+   "name": "LeviLamina 26.60.8",
+   "url": "https://github.com/LiteLDev/LeviLamina/releases/download/v26.60.8/levilamina-v26.60.8-client-release-windows-x64.zip",
+   "sha256": "0c616bc19f739358bc4554115519ee21e701d8c7cbfa1d6e3a685ddd82afb423",
+   "size": 12659131,
+   "put": [
+    [
+     "LeviLamina/",
+     "mods/LeviLamina/"
+    ]
+   ]
+  },
+  {
+   "name": "PreLoader 1.16.8",
+   "url": "https://github.com/LiteLDev/PreLoader/releases/download/v1.16.8/preloader-v1.16.8-windows-x64.zip",
+   "sha256": "1a54b580084cea0e80a1ae9048d71296f81abc81ed5b97cfdf4195428c4da4e5",
+   "size": 3958331,
+   "put": [
+    [
+     "bin/PreLoader.dll",
+     "PreLoader.dll"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's data for Minecraft 1.26.60.05",
+   "url": "https://github.com/LiteLDev/bedrock-runtime-data/releases/download/v26.60.5-client.16/bedrock-runtime-data-v26.60.5-client.16-windows-x64.zip",
+   "sha256": "dc042a1e0058d78a9a98083a2d40fa5acaa7e5a9612b4297ba94d6ce8b7a9704",
+   "size": 49138070,
+   "put": [
+    [
+     "bedrock_runtime_data",
+     "bedrock_runtime_data"
+    ]
+   ]
+  },
+  {
+   "name": "PeEditor 3.9.3",
+   "url": "https://github.com/LiteLDev/PeEditor/releases/download/v3.9.3/PeEditor.exe",
+   "sha256": "505b80a252066374c414cfff01f5dbd875aedc7a8399428488ab835e19ee3796",
+   "size": 489984,
+   "put": [
+    [
+     "",
+     "PeEditor.exe"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (de)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/de.json",
+   "sha256": "5b12a1b9525e41be488d354942286fd1d569edc406ff1751d6050cf08e98e77b",
+   "size": 8825,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/de.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (en)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/en.json",
+   "sha256": "1d12a2531712112651046c32da6c0ab255e8101108d8b7d24faabe8320d6a8e0",
+   "size": 8116,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/en.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (fr)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/fr.json",
+   "sha256": "e3d0d4f5206c4134dbe86b759898cffc9501161e59f04e94765d0e52b9fdd7f2",
+   "size": 8854,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/fr.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (id)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/id.json",
+   "sha256": "9ebef32c8cb1055de5b23457a06c30e770d9e68c9f45a621c4091fbe3ecad6a0",
+   "size": 8363,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/id.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (it)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/it.json",
+   "sha256": "9353c9f05fc7dc24e6cc37752a12f98bf05a5bf67c2bda814badd35907da34ba",
+   "size": 8717,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/it.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (ja)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/ja.json",
+   "sha256": "787aeffedbe52d626755f1ce08aada9286b378d0ca41f606feecb1daea0dfcd6",
+   "size": 9965,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/ja.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (ko)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/ko.json",
+   "sha256": "09f266e68b6a6bfd753487469115148ea5f8037dc23f6aad226891cc64d17255",
+   "size": 9137,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/ko.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (pt_BR)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/pt_BR.json",
+   "sha256": "34e31488e2e2e2f2e9ff8433fec52d3224b74c04fb96bcb4b75378ab35dc96f2",
+   "size": 8610,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/pt_BR.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (ru)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/ru.json",
+   "sha256": "ff6f6db4004339eb06180f0a11b32a09948f2e5940c1c945a8379392563a8796",
+   "size": 10969,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/ru.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (th)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/th.json",
+   "sha256": "c4f4cda337fdee76de9a19a541cfbe0d2859262b1ba5ad5aa9471727063bd677",
+   "size": 13466,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/th.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (tr)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/tr.json",
+   "sha256": "db51bf3cd06e59bfb712c3d02122e96c8074b0b4f552f2cd8f367d1e076ba6f4",
+   "size": 8723,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/tr.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (uk)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/uk.json",
+   "sha256": "524e4dcedb81851f8192b91a10cc21a6db748169b7c279d6c2bd26ca6c080373",
+   "size": 10881,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/uk.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (vi)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/vi.json",
+   "sha256": "cd619aa9073f0ba2eb528b0f38933c2804f5c51e63d0f146c898f6bb7af3c3b9",
+   "size": 8975,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/vi.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (zh_CN)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/zh_CN.json",
+   "sha256": "7c4de969cb554304ad0c80be5e97ea4ecdc44389c6227f439da8a3d89fbeeeb7",
+   "size": 7998,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/zh_CN.json"
+    ]
+   ]
+  },
+  {
+   "name": "LeviLamina's words (zh_TW)",
+   "url": "https://raw.githubusercontent.com/LiteLDev/levilamina-loc/v1.7.0/lang/zh_TW.json",
+   "sha256": "d6adc09d7ad1431d3768ff929b26279603170761733e0f1aa0932b3bb5d77109",
+   "size": 8028,
+   "put": [
+    [
+     "",
+     "mods/LeviLamina/lang/zh_TW.json"
+    ]
+   ]
+  }
+ ],
+ "preloaderConfig": {
+  "colorLog": true,
+  "logLevel": 4,
+  "logPath": "./logs/",
+  "modsPath": "./mods/",
+  "version": 1
+ }
+}

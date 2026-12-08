@@ -1,0 +1,137 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.psr.mannequin.pose": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            "q.property('psr:far') > 0 ? (math.mod(q.property('psr:far'), 128) - 64) * 256 : 0",
+            "q.property('psr:far') > 0 ? (math.mod(math.floor(q.property('psr:far') / 128), 128) - 64) * 256 : 0",
+            "q.property('psr:far') > 0 ? (64 - math.floor(q.property('psr:far') / 16384)) * 256 : 0"
+          ],
+          "scale": [
+            "math.floor(q.property('psr:skin') / 128) > 0 ? math.floor(q.property('psr:skin') / 128) / 4096 : 1",
+            "math.floor(q.property('psr:skin') / 128) > 0 ? math.floor(q.property('psr:skin') / 128) / 4096 : 1",
+            "math.floor(q.property('psr:skin') / 128) > 0 ? math.floor(q.property('psr:skin') / 128) / 4096 : 1"
+          ]
+        },
+        "pose_root": {
+          "rotation": [
+            "v.sa0",
+            "v.sa1",
+            "v.sa2"
+          ]
+        },
+        "waist": {
+          "rotation": [
+            "v.sa3",
+            "v.sa4",
+            "v.sa5"
+          ],
+          "position": [
+            "v.so0",
+            "v.so1",
+            "v.so2"
+          ]
+        },
+        "body": {
+          "rotation": [
+            "v.sa6",
+            "v.sa7",
+            "v.sa8"
+          ],
+          "position": [
+            "v.so3",
+            "v.so4",
+            "v.so5"
+          ]
+        },
+        "head": {
+          "rotation": [
+            "v.sa9",
+            "v.sa10",
+            "v.sa11"
+          ],
+          "position": [
+            "v.so6",
+            "v.so7",
+            "v.so8"
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "v.sa12",
+            "v.sa13",
+            "v.sa14"
+          ],
+          "position": [
+            "v.so9",
+            "v.so10",
+            "v.so11"
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "v.sa15",
+            "v.sa16",
+            "v.sa17"
+          ],
+          "position": [
+            "v.so12",
+            "v.so13",
+            "v.so14"
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            "v.sa18",
+            "v.sa19",
+            "v.sa20"
+          ],
+          "position": [
+            "v.so15",
+            "v.so16",
+            "v.so17"
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "v.sa21",
+            "v.sa22",
+            "v.sa23"
+          ],
+          "position": [
+            "v.so18",
+            "v.so19",
+            "v.so20"
+          ]
+        },
+        "rightItem": {
+          "rotation": [
+            "v.sa24",
+            "v.sa25",
+            "v.sa26"
+          ],
+          "position": [
+            "v.so21",
+            "v.so22",
+            "v.so23"
+          ]
+        },
+        "leftItem": {
+          "rotation": [
+            "v.sa27",
+            "v.sa28",
+            "v.sa29"
+          ],
+          "position": [
+            "v.so24",
+            "v.so25",
+            "v.so26"
+          ]
+        }
+      }
+    }
+  }
+}

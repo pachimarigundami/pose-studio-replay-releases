@@ -1,0 +1,72 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.psr.mannequin": {
+      "arrays": {
+        "textures": {
+          "Array.skins": [
+            "Texture.default",
+            "Texture.skin1",
+            "Texture.skin2",
+            "Texture.skin3",
+            "Texture.skin4",
+            "Texture.skin5",
+            "Texture.skin6",
+            "Texture.skin7",
+            "Texture.skin8",
+            "Texture.skin9",
+            "Texture.skin10",
+            "Texture.skin11",
+            "Texture.skin12",
+            "Texture.skin13",
+            "Texture.skin14",
+            "Texture.skin15",
+            "Texture.skin16",
+            "Texture.skin17",
+            "Texture.skin18",
+            "Texture.skin19",
+            "Texture.skin20",
+            "Texture.skin21",
+            "Texture.skin22",
+            "Texture.skin23",
+            "Texture.skin24",
+            "Texture.skin25",
+            "Texture.skin26",
+            "Texture.skin27",
+            "Texture.skin28",
+            "Texture.skin29",
+            "Texture.skin30",
+            "Texture.skin31",
+            "Texture.skin32"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "math.mod(q.property('psr:skin'), 128) >= 64 ? Texture.clear : Array.skins[math.mod(q.property('psr:skin'), 64)]"
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        },
+        {
+          "rightArmClassic": "!q.property('psr:slim')"
+        },
+        {
+          "leftArmClassic": "!q.property('psr:slim')"
+        },
+        {
+          "rightArmSlim": "q.property('psr:slim')"
+        },
+        {
+          "leftArmSlim": "q.property('psr:slim')"
+        }
+      ]
+    }
+  }
+}
