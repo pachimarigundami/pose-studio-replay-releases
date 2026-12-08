@@ -1,7 +1,7 @@
 {
     "name": "pose-studio-replay",
     "entry": "pose_studio_replay.dll",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "type": "native",
     "platform": "client",
     "author": "liambevin2000"

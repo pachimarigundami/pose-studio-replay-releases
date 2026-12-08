@@ -3,7 +3,7 @@
 An editor inside Minecraft Bedrock for posed shots and videos: mannequins and mobs, cameras,
 recorded takes, a timeline and video export.
 
-Version 0.1.0, for Minecraft 1.26.60.05 on Windows.
+Version 0.1.1, for Minecraft 1.26.60.05 on Windows.
 
 ## Install
 
