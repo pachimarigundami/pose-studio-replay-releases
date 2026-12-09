@@ -3,13 +3,13 @@
 An editor inside Minecraft Bedrock for posed shots and videos: mannequins and mobs, cameras,
 recorded takes, a timeline and video export.
 
-Version 0.1.1, for Minecraft 1.26.60.05 on Windows.
+Version 0.1.2, for Minecraft 1.26.60.05 on Windows.
 
 ## Install
 
 1. Install [LeviLauncher](https://github.com/LiteLDev/LeviLauncher/releases/latest).
 2. In LeviLauncher, add a new version: **Release 1.26.60.05**.
-3. Download **[PoseStudioReplaySetup.exe](https://github.com/liambevin2000/pose-studio-replay-releases/raw/main/PoseStudioReplaySetup.exe)** and run it.
+3. Download **[PoseStudioReplaySetup.exe](https://github.com/pachimarigundami/pose-studio-replay-releases/raw/main/PoseStudioReplaySetup.exe)** and run it.
    Windows may say it protected your PC (the setup isn't signed): choose **More info**, then **Run anyway**.
 4. Pick the 1.26.60.05 version and press **Install**. The setup adds LeviLamina (from LiteLDev, its makers) and Pose Studio Replay.
 5. Start that version from LeviLauncher. Make or edit a world with **Cheats** on and the **Pose Studio Replay** behavior pack added, then press **F8** in the world for the editor.

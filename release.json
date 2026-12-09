@@ -1,20 +1,19 @@
 {
- "version": "0.1.1",
+ "version": "0.1.2",
  "game": "1.26.60.05",
  "levilamina": "26.60.8",
  "notes": [
-  "Items from a world's packs show their own pictures in the equipment list.",
-  "Pack mobs (like DragonCraft's people and monsters) no longer die as they're added, as acting mobs or as a take's mob."
+  "Updates now come from the new GitHub address."
  ],
  "files": [
   {
    "path": "mod/manifest.json",
-   "sha256": "2deecf8e49ae085aebe7b88a51f5d7e3117bcef6077d753d7ba93ad3ab6bd881",
-   "size": 187
+   "sha256": "15f9572cefa588a762063c37b3ff744b648c04cb39e94a3bf44278dc338d2f5c",
+   "size": 190
   },
   {
    "path": "mod/pose_studio_replay.dll",
-   "sha256": "ba67f7251b1106a35196975d9fef834c20b3b78bf7ee9890a6981a9f15e7e4e7",
+   "sha256": "efa4277c5bc7890ec42890bf2c9f023ca8686d6a2d325a0fd0d36ef070b4f184",
    "size": 5072896
   },
   {
