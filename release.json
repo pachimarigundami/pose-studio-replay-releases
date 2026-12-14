@@ -1,21 +1,21 @@
 {
- "version": "0.1.3",
+ "version": "0.1.4",
  "game": "1.26.60.05",
  "levilamina": "26.60.8",
  "notes": [
-  "Fast flying: press F7 while playing to fly faster in your own worlds (View > Fast flying sets how fast: 2x to 16x).",
-  "Acting mobs started partway through an animation now play it from that point."
+  "Acting mobs run when they go fast, with their own run animation if they have one (\"Runs when fast\" in their Walking tab turns it off).",
+  "Locations: Teleport player to location (right-click it in Objects, or the button in its Attributes)."
  ],
  "files": [
   {
    "path": "mod/manifest.json",
-   "sha256": "da6b7002cc8a736183897ce1305b0bb2e1b6a04ee840f1076733a56f7d28ec1e",
+   "sha256": "f7976b5014ddd300c8dcb28343069d59b3dc6d10edd028d1aebdb3c7320297d4",
    "size": 190
   },
   {
    "path": "mod/pose_studio_replay.dll",
-   "sha256": "1a2cf39d390fde36e630135515c5d29c13ffac6751a7bb037de20c54eb5f6f4e",
-   "size": 5081088
+   "sha256": "874330e1278b79426feade0c355ea9b7140d87d5cba2a87abeed779336dc1f7b",
+   "size": 5089792
   },
   {
    "path": "mod/vanilla_particles/LICENSE.md",
