@@ -2370,9 +2370,18 @@ function onScriptEvent({ id, message, sourceEntity }) {
   if (!id.startsWith("psr:")) return;
   try {
     switch (id) {
-      case "psr:hello":
+      case "psr:hello": {
+        // (the world's folder, from the mod: a copy of a world has its id, so one that's moved to
+        // another folder takes an id of its own; the editor keeps things for each world by it)
+        const folder = String(JSON.parse(message || "{}").folder ?? "");
+        const was = world.getDynamicProperty("psr:worldFolder");
+        if (folder && was !== folder) {
+          if (typeof was === "string" && was) world.setDynamicProperty("psr:worldId", undefined);
+          world.setDynamicProperty("psr:worldFolder", folder);
+        }
         tell(`linked to the editor`, true);
         break;
+      }
       case "psr:ask":
         ask(message, sourceEntity);
         break;
@@ -3035,7 +3044,13 @@ function goBack(player) {
 
 // A scene change from the editor: {"c": [changes]} (see applyChange).
 function applyChangeMessage(message) {
-  const changes = JSON.parse(message || "{}").c ?? [];
+  const parsed = JSON.parse(message || "{}");
+  // (made in another world's scene: the editor still had that one. Not this world's)
+  if (parsed.w && parsed.w !== worldId()) {
+    console.warn(`[Pose Studio Replay] changes made for another world (${parsed.w}) left out`);
+    return;
+  }
+  const changes = parsed.c ?? [];
   let changed = false;
   for (const change of changes) {
     if (applyChange(change)) {

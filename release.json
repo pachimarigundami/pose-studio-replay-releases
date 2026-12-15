@@ -1,21 +1,22 @@
 {
- "version": "0.1.4",
+ "version": "0.1.5",
  "game": "1.26.60.05",
  "levilamina": "26.60.8",
  "notes": [
-  "Acting mobs run when they go fast, with their own run animation if they have one (\"Runs when fast\" in their Walking tab turns it off).",
-  "Locations: Teleport player to location (right-click it in Objects, or the button in its Attributes)."
+  "F6 turns no clip on and off; Alt+R reshoots a take from where it began.",
+  "Locations and everything else stay in their own world, and new locations and cameras go where you stand.",
+  "Custom mobs run when they go fast, and acting mobs no longer rubber-band during a video export."
  ],
  "files": [
   {
    "path": "mod/manifest.json",
-   "sha256": "f7976b5014ddd300c8dcb28343069d59b3dc6d10edd028d1aebdb3c7320297d4",
+   "sha256": "19f2d4a29443af70a62282f56237d13bc120e442ff3dc46c6711e8f350f81e72",
    "size": 190
   },
   {
    "path": "mod/pose_studio_replay.dll",
-   "sha256": "874330e1278b79426feade0c355ea9b7140d87d5cba2a87abeed779336dc1f7b",
-   "size": 5089792
+   "sha256": "76dee1bbb7cf8d3806f824e6bcc9b330ce01c001b05289684cc68731d39d5005",
+   "size": 5137920
   },
   {
    "path": "mod/vanilla_particles/LICENSE.md",
@@ -1207,8 +1208,8 @@
   },
   {
    "path": "packs/PoseStudioReplay_BP/scripts/main.js",
-   "sha256": "93356578f89d804dda445aec31bf8fbb7ca79c0d9e6278344c762b8488a106e6",
-   "size": 154336
+   "sha256": "1d767ff228f9116a7a7231119c4187132c935bf1bc2b102073a59e26e6c58b0d",
+   "size": 155157
   },
   {
    "path": "packs/PoseStudioReplay_RP/animations/backdrop.animation.json",
