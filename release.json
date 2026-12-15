@@ -1,22 +1,20 @@
 {
- "version": "0.1.5",
+ "version": "0.1.6",
  "game": "1.26.60.05",
  "levilamina": "26.60.8",
  "notes": [
-  "F6 turns no clip on and off; Alt+R reshoots a take from where it began.",
-  "Locations and everything else stay in their own world, and new locations and cameras go where you stand.",
-  "Custom mobs run when they go fast, and acting mobs no longer rubber-band during a video export."
+  "Mobs with a lot of parts (like some of DragonCraft's) now take their pose."
  ],
  "files": [
   {
    "path": "mod/manifest.json",
-   "sha256": "19f2d4a29443af70a62282f56237d13bc120e442ff3dc46c6711e8f350f81e72",
+   "sha256": "b75e3e5726abced66c33889f5fd30c51be57f2d775121129a398afbc32bb7282",
    "size": 190
   },
   {
    "path": "mod/pose_studio_replay.dll",
-   "sha256": "76dee1bbb7cf8d3806f824e6bcc9b330ce01c001b05289684cc68731d39d5005",
-   "size": 5137920
+   "sha256": "4c8b35ff07a9168543c68cae288a191168ad2c501a633d70b6abd860f627d4cf",
+   "size": 5139456
   },
   {
    "path": "mod/vanilla_particles/LICENSE.md",
