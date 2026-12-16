@@ -1,20 +1,20 @@
 {
- "version": "0.1.6",
+ "version": "0.1.7",
  "game": "1.26.60.05",
  "levilamina": "26.60.8",
  "notes": [
-  "Mobs with a lot of parts (like some of DragonCraft's) now take their pose."
+  "Ctrl+Alt+V copies where you are and where you're looking as a /tp command (in the editor: the view under the mouse)."
  ],
  "files": [
   {
    "path": "mod/manifest.json",
-   "sha256": "b75e3e5726abced66c33889f5fd30c51be57f2d775121129a398afbc32bb7282",
+   "sha256": "16cb45295fed5bc98c953c69f6e8a6a9f8dfffe84fafcc2c1a18e30cf7ef05f0",
    "size": 190
   },
   {
    "path": "mod/pose_studio_replay.dll",
-   "sha256": "4c8b35ff07a9168543c68cae288a191168ad2c501a633d70b6abd860f627d4cf",
-   "size": 5139456
+   "sha256": "6ffd3af50345b15e7ed94cd7647c73d752cd606b7d7fac70a90d7b8e9ba5427d",
+   "size": 5142016
   },
   {
    "path": "mod/vanilla_particles/LICENSE.md",
